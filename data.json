@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T19:45:18.487100+00:00",
+ "generated_at": "2026-11-30T21:45:19.760849+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -3354,10 +3354,10 @@
    "date": "2026-11-30",
    "burn_complete": false,
    "intake": {
-    "cal": 905,
-    "protein": 74,
-    "carbs": 93,
-    "fat": 25
+    "cal": 1425,
+    "protein": 112,
+    "carbs": 158,
+    "fat": 38
    },
    "meals": [
     {
@@ -3404,10 +3404,19 @@
      "protein": 3,
      "carbs": 38,
      "fat": 10
+    },
+    {
+     "time": "12:43",
+     "type": "lunch",
+     "summary": null,
+     "cal": 520,
+     "protein": 38,
+     "carbs": 65,
+     "fat": 13
     }
    ],
-   "burn_total": 850,
-   "burn_active": 139,
+   "burn_total": 908,
+   "burn_active": 155,
    "weight_lb": null
   }
  ],
@@ -154046,8 +154055,8 @@
    ],
    [
     11,
-    60,
-    71
+    67,
+    86
    ]
   ]
  },
