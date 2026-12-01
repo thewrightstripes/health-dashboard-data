@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T15:45:10.614284+00:00",
+ "generated_at": "2026-12-01T17:45:09.808951+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -3440,10 +3440,25 @@
   {
    "date": "2026-12-01",
    "burn_complete": false,
-   "intake": null,
-   "meals": [],
-   "burn_total": 510,
-   "burn_active": 34,
+   "intake": {
+    "cal": 955,
+    "protein": 75,
+    "carbs": 114,
+    "fat": 20
+   },
+   "meals": [
+    {
+     "time": "08:35",
+     "type": "breakfast",
+     "summary": "Breakfast: cappuccino, protein smoothie, Noka pouch, 2 yogurt cups",
+     "cal": 955,
+     "protein": 75,
+     "carbs": 114,
+     "fat": 20
+    }
+   ],
+   "burn_total": 722,
+   "burn_active": 172,
    "weight_lb": 159.0
   }
  ],
@@ -142760,6 +142775,13 @@
     20,
     64,
     93
+   ]
+  ],
+  "2026-12-01": [
+   [
+    7,
+    72,
+    122
    ]
   ]
  },
