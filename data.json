@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T19:45:08.129304+00:00",
+ "generated_at": "2026-12-01T21:45:21.202288+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -3441,10 +3441,10 @@
    "date": "2026-12-01",
    "burn_complete": false,
    "intake": {
-    "cal": 955,
-    "protein": 75,
-    "carbs": 114,
-    "fat": 20
+    "cal": 1495,
+    "protein": 112,
+    "carbs": 151,
+    "fat": 47
    },
    "meals": [
     {
@@ -3455,10 +3455,19 @@
      "protein": 75,
      "carbs": 114,
      "fat": 20
+    },
+    {
+     "time": "12:12",
+     "type": "lunch",
+     "summary": "Lunch: salad kit with 2 StarKist chipotle tuna pouches",
+     "cal": 540,
+     "protein": 37,
+     "carbs": 37,
+     "fat": 27
     }
    ],
-   "burn_total": 882,
-   "burn_active": 168,
+   "burn_total": 1057,
+   "burn_active": 180,
    "weight_lb": 159.0
   }
  ],
@@ -142795,8 +142804,18 @@
    ],
    [
     10,
-    68,
+    67,
     102
+   ],
+   [
+    11,
+    63,
+    93
+   ],
+   [
+    12,
+    70,
+    83
    ]
   ]
  },
