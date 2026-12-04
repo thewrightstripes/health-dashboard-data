@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T15:45:04.034404+00:00",
+ "generated_at": "2026-12-04T17:45:00.750843+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -3166,7 +3166,7 @@
      "fat": 57
     }
    ],
-   "burn_total": 2508,
+   "burn_total": 2474,
    "burn_active": 858,
    "weight_lb": null
   },
@@ -3550,7 +3550,7 @@
   },
   {
    "date": "2026-12-03",
-   "burn_complete": false,
+   "burn_complete": true,
    "intake": {
     "cal": 2650,
     "protein": 155,
@@ -3631,12 +3631,56 @@
      "fat": 39
     }
    ],
-   "burn_total": 2110,
-   "burn_active": 309,
+   "burn_total": 2700,
+   "burn_active": 340,
    "weight_lb": 158.0
+  },
+  {
+   "date": "2026-12-04",
+   "burn_complete": false,
+   "intake": {
+    "cal": 765,
+    "protein": 58,
+    "carbs": 77,
+    "fat": 23
+   },
+   "meals": [
+    {
+     "time": "07:59",
+     "type": "breakfast",
+     "summary": "Sugar cookie, small (estimate); Evolution Fresh green juice, 1 bottle 450 mL (label)",
+     "cal": 190,
+     "protein": 4,
+     "carbs": 31,
+     "fat": 5
+    },
+    {
+     "time": "08:26",
+     "type": "breakfast",
+     "summary": "Breakfast tray (photo estimate): egg white vegetable frittata x2 (126), smoked salmon about 3 oz (180), wilted spinach (60), Greek yogurt 3/4 cup Chobani vanilla (130), raspberries about 3/4 cup (50), ginger shot (30)",
+     "cal": 575,
+     "protein": 54,
+     "carbs": 46,
+     "fat": 18
+    }
+   ],
+   "burn_total": 371,
+   "burn_active": 171,
+   "weight_lb": null
   }
  ],
  "workouts": [
+  {
+   "id": "healthconnect_13538f07-7fbc-3975-91c8-640fadc376f2",
+   "type": "other",
+   "date": "2026-12-03",
+   "start": "17:04",
+   "end": "18:04",
+   "dur_min": 60,
+   "hr_avg": 135,
+   "hr_max": 170,
+   "distance_m": 145
+  },
   {
    "id": "healthconnect_61baca60-7094-383a-85f1-5ec961a19d8b",
    "type": "strength_training",
@@ -143289,7 +143333,7 @@
    [
     23,
     53,
-    75
+    67
    ]
   ],
   "2026-11-27": [
@@ -143926,79 +143970,141 @@
   ],
   "2026-12-03": [
    [
+    0,
+    50,
+    74
+   ],
+   [
+    1,
+    50,
+    74
+   ],
+   [
+    2,
+    50,
+    73
+   ],
+   [
+    3,
+    50,
+    75
+   ],
+   [
+    4,
+    50,
+    85
+   ],
+   [
     5,
-    53,
+    50,
+    72
+   ],
+   [
+    6,
+    56,
     74
    ],
    [
     7,
-    75,
-    136
+    70,
+    117
    ],
    [
     8,
-    60,
-    90
+    68,
+    136
    ],
    [
     9,
-    57,
-    75
+    59,
+    89
    ],
    [
     10,
-    52,
-    79
+    54,
+    73
    ],
    [
     11,
-    53,
-    69
+    54,
+    79
    ],
    [
     12,
     58,
-    88
+    80
    ],
    [
     13,
-    64,
-    92
+    63,
+    88
    ],
    [
     14,
     62,
-    86
+    92
    ],
    [
     15,
-    66,
+    61,
     124
    ],
    [
     16,
-    73,
-    108
+    72,
+    115
    ],
    [
     17,
-    138,
-    168
+    131,
+    170
    ],
    [
     18,
-    84,
-    126
+    106,
+    168
    ],
    [
     19,
-    82,
-    117
+    84,
+    128
    ],
    [
     20,
-    67,
-    91
+    75,
+    117
+   ],
+   [
+    21,
+    62,
+    106
+   ],
+   [
+    22,
+    58,
+    87
+   ],
+   [
+    23,
+    52,
+    93
+   ]
+  ],
+  "2026-12-04": [
+   [
+    6,
+    84,
+    98
+   ],
+   [
+    7,
+    72,
+    103
+   ],
+   [
+    8,
+    75,
+    107
    ]
   ]
  },
