@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T03:45:03.919214+00:00",
+ "generated_at": "2026-12-05T05:44:55.415009+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -3639,10 +3639,10 @@
    "date": "2026-12-04",
    "burn_complete": false,
    "intake": {
-    "cal": 1040,
-    "protein": 62,
-    "carbs": 111,
-    "fat": 37
+    "cal": 1510,
+    "protein": 88,
+    "carbs": 151,
+    "fat": 47
    },
    "meals": [
     {
@@ -3671,10 +3671,19 @@
      "protein": 4,
      "carbs": 34,
      "fat": 14
+    },
+    {
+     "time": "20:30",
+     "type": "dinner",
+     "summary": "2 small chicken tacos (estimate 200 each) + non-alcoholic IPA (70)",
+     "cal": 470,
+     "protein": 26,
+     "carbs": 40,
+     "fat": 10
     }
    ],
-   "burn_total": 1148,
-   "burn_active": 366,
+   "burn_total": 1404,
+   "burn_active": 509,
    "weight_lb": null
   }
  ],
@@ -144157,8 +144166,18 @@
    ],
    [
     17,
-    80,
-    97
+    72,
+    119
+   ],
+   [
+    18,
+    71,
+    101
+   ],
+   [
+    19,
+    68,
+    101
    ]
   ]
  },
