@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T15:45:05.802454+00:00",
+ "generated_at": "2026-12-05T17:44:58.021782+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -3684,6 +3684,39 @@
    ],
    "burn_total": 2369,
    "burn_active": 629,
+   "weight_lb": null
+  },
+  {
+   "date": "2026-12-05",
+   "burn_complete": false,
+   "intake": {
+    "cal": 555,
+    "protein": 67,
+    "carbs": 34,
+    "fat": 13
+   },
+   "meals": [
+    {
+     "time": "09:07",
+     "type": "breakfast",
+     "summary": "1 egg fried in light oil (100) + double protein shake, 2 scoops Transparent Labs (280)",
+     "cal": 380,
+     "protein": 62,
+     "carbs": 6,
+     "fat": 8
+    },
+    {
+     "time": "09:27",
+     "type": "breakfast",
+     "summary": "Pancake, 1 medium, plain (photo estimate)",
+     "cal": 175,
+     "protein": 5,
+     "carbs": 28,
+     "fat": 5
+    }
+   ],
+   "burn_total": 152,
+   "burn_active": 75,
    "weight_lb": null
   }
  ],
@@ -144228,6 +144261,18 @@
     23,
     50,
     72
+   ]
+  ],
+  "2026-12-05": [
+   [
+    6,
+    66,
+    103
+   ],
+   [
+    7,
+    61,
+    99
    ]
   ]
  },
