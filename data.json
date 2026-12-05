@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T17:44:58.021782+00:00",
+ "generated_at": "2026-12-05T19:45:00.114065+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -3690,10 +3690,10 @@
    "date": "2026-12-05",
    "burn_complete": false,
    "intake": {
-    "cal": 555,
-    "protein": 67,
-    "carbs": 34,
-    "fat": 13
+    "cal": 1365,
+    "protein": 110,
+    "carbs": 85,
+    "fat": 58
    },
    "meals": [
     {
@@ -3713,11 +3713,29 @@
      "protein": 5,
      "carbs": 28,
      "fat": 5
+    },
+    {
+     "time": "11:18",
+     "type": "snack",
+     "summary": "Edamame snack pack (label)",
+     "cal": 110,
+     "protein": 12,
+     "carbs": 7,
+     "fat": 4
+    },
+    {
+     "time": "11:20",
+     "type": "lunch",
+     "summary": "Snack plate (photo estimate): prosciutto and salami (260), hummus about 1/3 cup (180), flatbread crackers (120), brie about 1 oz (95), raw veggies (45)",
+     "cal": 700,
+     "protein": 31,
+     "carbs": 44,
+     "fat": 41
     }
    ],
-   "burn_total": 152,
-   "burn_active": 75,
-   "weight_lb": null
+   "burn_total": 305,
+   "burn_active": 152,
+   "weight_lb": 158.8
   }
  ],
  "workouts": [
@@ -144273,6 +144291,11 @@
     7,
     61,
     99
+   ],
+   [
+    8,
+    79,
+    109
    ]
   ]
  },
