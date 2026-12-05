@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T23:44:57.437220+00:00",
+ "generated_at": "2026-12-05T01:45:04.819472+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -3639,10 +3639,10 @@
    "date": "2026-12-04",
    "burn_complete": false,
    "intake": {
-    "cal": 765,
-    "protein": 58,
-    "carbs": 77,
-    "fat": 23
+    "cal": 1040,
+    "protein": 62,
+    "carbs": 111,
+    "fat": 37
    },
    "meals": [
     {
@@ -3662,10 +3662,19 @@
      "protein": 54,
      "carbs": 46,
      "fat": 18
+    },
+    {
+     "time": "17:17",
+     "type": "dinner",
+     "summary": "Half of a 2-scoop ice cream cup with rainbow sprinkles (photo estimate, shared cup)",
+     "cal": 275,
+     "protein": 4,
+     "carbs": 34,
+     "fat": 14
     }
    ],
-   "burn_total": 710,
-   "burn_active": 238,
+   "burn_total": 886,
+   "burn_active": 270,
    "weight_lb": null
   }
  ],
@@ -144128,8 +144137,18 @@
    ],
    [
     13,
-    65,
-    78
+    63,
+    76
+   ],
+   [
+    14,
+    66,
+    112
+   ],
+   [
+    15,
+    59,
+    75
    ]
   ]
  },
