@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T15:44:59.932484+00:00",
+ "generated_at": "2026-12-06T17:45:07.171856+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -3763,9 +3763,55 @@
    "burn_total": 2776,
    "burn_active": 1185,
    "weight_lb": 158.8
+  },
+  {
+   "date": "2026-12-06",
+   "burn_complete": false,
+   "intake": {
+    "cal": 200,
+    "protein": 20,
+    "carbs": 16,
+    "fat": 7
+   },
+   "meals": [
+    {
+     "time": "08:13",
+     "type": "breakfast",
+     "summary": "Barebells cookie (label values from the Cashew Caramel bar on file)",
+     "cal": 200,
+     "protein": 20,
+     "carbs": 16,
+     "fat": 7
+    }
+   ],
+   "burn_total": 486,
+   "burn_active": 88,
+   "weight_lb": null
   }
  ],
  "workouts": [
+  {
+   "id": "healthconnect_8879b6a2-a556-3aeb-8ba7-da6dee2e2147",
+   "type": "other",
+   "date": "2026-12-06",
+   "start": "08:41",
+   "end": "09:02",
+   "dur_min": 22,
+   "hr_avg": 124,
+   "hr_max": 137,
+   "distance_m": 289
+  },
+  {
+   "id": "healthconnect_b840d849-6f59-3697-bcca-6a1ea54be5d5",
+   "type": "rowing",
+   "date": "2026-12-06",
+   "start": "08:32",
+   "end": "08:40",
+   "dur_min": 8,
+   "hr_avg": 160,
+   "hr_max": 194,
+   "distance_m": 12
+  },
   {
    "id": "healthconnect_2454bad2-b33b-33bd-a28a-94462aecb3c0",
    "type": "walking",
@@ -144450,6 +144496,18 @@
     23,
     51,
     81
+   ]
+  ],
+  "2026-12-06": [
+   [
+    7,
+    81,
+    102
+   ],
+   [
+    8,
+    120,
+    194
    ]
   ]
  },
