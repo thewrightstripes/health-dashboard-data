@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T01:45:08.683058+00:00",
+ "generated_at": "2026-12-06T03:45:03.347449+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -3690,10 +3690,10 @@
    "date": "2026-12-05",
    "burn_complete": false,
    "intake": {
-    "cal": 1505,
-    "protein": 130,
-    "carbs": 89,
-    "fat": 62
+    "cal": 2105,
+    "protein": 161,
+    "carbs": 163,
+    "fat": 83
    },
    "meals": [
     {
@@ -3740,10 +3740,28 @@
      "protein": 20,
      "carbs": 4,
      "fat": 4
+    },
+    {
+     "time": "18:00",
+     "type": "dinner",
+     "summary": "PCC chicken enchilada, 1 enchilada from family-size tray (photo estimate)",
+     "cal": 430,
+     "protein": 28,
+     "carbs": 30,
+     "fat": 21
+    },
+    {
+     "time": "19:01",
+     "type": "dinner",
+     "summary": "Pomelo, about 3/4 of a large fruit (photo estimate, corrected by Paul)",
+     "cal": 170,
+     "protein": 3,
+     "carbs": 44,
+     "fat": 0
     }
    ],
-   "burn_total": 1252,
-   "burn_active": 778,
+   "burn_total": 1497,
+   "burn_active": 989,
    "weight_lb": 158.8
   }
  ],
@@ -144340,6 +144358,16 @@
     15,
     56,
     90
+   ],
+   [
+    17,
+    70,
+    101
+   ],
+   [
+    18,
+    72,
+    91
    ]
   ]
  },
