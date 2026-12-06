@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T17:45:07.171856+00:00",
+ "generated_at": "2026-12-06T19:45:10.344395+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -3768,10 +3768,10 @@
    "date": "2026-12-06",
    "burn_complete": false,
    "intake": {
-    "cal": 200,
-    "protein": 20,
-    "carbs": 16,
-    "fat": 7
+    "cal": 540,
+    "protein": 25,
+    "carbs": 64,
+    "fat": 21
    },
    "meals": [
     {
@@ -3782,10 +3782,19 @@
      "protein": 20,
      "carbs": 16,
      "fat": 7
+    },
+    {
+     "time": "11:05",
+     "type": "lunch",
+     "summary": "Muffin, medium, appears chocolate chip (photo estimate)",
+     "cal": 340,
+     "protein": 5,
+     "carbs": 48,
+     "fat": 14
     }
    ],
-   "burn_total": 486,
-   "burn_active": 88,
+   "burn_total": 760,
+   "burn_active": 129,
    "weight_lb": null
   }
  ],
@@ -144508,6 +144517,16 @@
     8,
     120,
     194
+   ],
+   [
+    9,
+    132,
+    164
+   ],
+   [
+    10,
+    92,
+    122
    ]
   ]
  },
