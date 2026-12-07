@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T03:35:52.193857+00:00",
+ "generated_at": "2026-12-07T03:36:43.117957+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -3639,12 +3639,21 @@
    "date": "2026-12-04",
    "burn_complete": true,
    "intake": {
-    "cal": 2540,
-    "protein": 155,
-    "carbs": 233,
-    "fat": 101
+    "cal": 2650,
+    "protein": 161,
+    "carbs": 246,
+    "fat": 103
    },
    "meals": [
+    {
+     "time": "07:00",
+     "type": "snack",
+     "summary": "Double cappuccino, 2% milk + 1/2 pump Torani (standing)",
+     "cal": 110,
+     "protein": 6,
+     "carbs": 13,
+     "fat": 2
+    },
     {
      "time": "07:59",
      "type": "breakfast",
@@ -3699,12 +3708,21 @@
    "date": "2026-12-05",
    "burn_complete": true,
    "intake": {
-    "cal": 2105,
-    "protein": 161,
-    "carbs": 163,
-    "fat": 83
+    "cal": 2215,
+    "protein": 167,
+    "carbs": 176,
+    "fat": 85
    },
    "meals": [
+    {
+     "time": "07:00",
+     "type": "snack",
+     "summary": "Double cappuccino, 2% milk + half pump Torani (standing)",
+     "cal": 110,
+     "protein": 6,
+     "carbs": 13,
+     "fat": 2
+    },
     {
      "time": "09:07",
      "type": "breakfast",
@@ -3777,12 +3795,21 @@
    "date": "2026-12-06",
    "burn_complete": false,
    "intake": {
-    "cal": 2230,
-    "protein": 86,
-    "carbs": 206,
-    "fat": 104
+    "cal": 2340,
+    "protein": 92,
+    "carbs": 219,
+    "fat": 106
    },
    "meals": [
+    {
+     "time": "07:00",
+     "type": "snack",
+     "summary": "Double cappuccino, 2% milk, half pump Torani (standing)",
+     "cal": 110,
+     "protein": 6,
+     "carbs": 13,
+     "fat": 2
+    },
     {
      "time": "08:13",
      "type": "breakfast",
