@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T01:45:03.811496+00:00",
+ "generated_at": "2026-12-07T03:35:52.193857+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -3639,10 +3639,10 @@
    "date": "2026-12-04",
    "burn_complete": true,
    "intake": {
-    "cal": 1510,
-    "protein": 88,
-    "carbs": 151,
-    "fat": 47
+    "cal": 2540,
+    "protein": 155,
+    "carbs": 233,
+    "fat": 101
    },
    "meals": [
     {
@@ -3662,6 +3662,15 @@
      "protein": 54,
      "carbs": 46,
      "fat": 18
+    },
+    {
+     "time": "12:07",
+     "type": "lunch",
+     "summary": "Lunch plate (photo estimate): breaded fried shrimp, about 6 (330), braised meat, looks like oxtail or short rib, about 4 oz (340), roasted squash about 1.5 cups (120), corn succotash about 3/4 cup (130), pecan pesto about 2 tbsp (110), lemon wedge (0)",
+     "cal": 1030,
+     "protein": 67,
+     "carbs": 82,
+     "fat": 54
     },
     {
      "time": "17:17",
@@ -3768,10 +3777,10 @@
    "date": "2026-12-06",
    "burn_complete": false,
    "intake": {
-    "cal": 540,
-    "protein": 25,
-    "carbs": 64,
-    "fat": 21
+    "cal": 2230,
+    "protein": 86,
+    "carbs": 206,
+    "fat": 104
    },
    "meals": [
     {
@@ -3791,10 +3800,28 @@
      "protein": 5,
      "carbs": 48,
      "fat": 14
+    },
+    {
+     "time": "12:56",
+     "type": "lunch",
+     "summary": "Meatloaf sandwich on a hoagie roll + side salad with feta, cranberries, almonds and vinaigrette (photo estimate)",
+     "cal": 1050,
+     "protein": 37,
+     "carbs": 70,
+     "fat": 55
+    },
+    {
+     "time": "17:48",
+     "type": "dinner",
+     "summary": "Pizza, 2 slices, butternut squash, bacon and caramelized onion, wood-fired (photo estimate)",
+     "cal": 640,
+     "protein": 24,
+     "carbs": 72,
+     "fat": 28
     }
    ],
-   "burn_total": 1538,
-   "burn_active": 634,
+   "burn_total": 1686,
+   "burn_active": 719,
    "weight_lb": null
   }
  ],
