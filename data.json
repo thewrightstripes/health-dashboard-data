@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T13:44:59.233751+00:00",
+ "generated_at": "2026-12-07T15:44:56.359824+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -3346,7 +3346,7 @@
      "fat": 0
     }
    ],
-   "burn_total": 2709,
+   "burn_total": 2675,
    "burn_active": 992,
    "weight_lb": null
   },
@@ -3847,8 +3847,8 @@
      "fat": 28
     }
    ],
-   "burn_total": 2053,
-   "burn_active": 749,
+   "burn_total": 2922,
+   "burn_active": 864,
    "weight_lb": null
   },
   {
@@ -3856,12 +3856,23 @@
    "burn_complete": false,
    "intake": null,
    "meals": [],
-   "burn_total": 337,
-   "burn_active": null,
+   "burn_total": 411,
+   "burn_active": 23,
    "weight_lb": null
   }
  ],
  "workouts": [
+  {
+   "id": "healthconnect_454eea3e-d697-3416-8ffb-b070836ed38e",
+   "type": "other",
+   "date": "2026-12-06",
+   "start": "09:05",
+   "end": "09:28",
+   "dur_min": 22,
+   "hr_avg": 136,
+   "hr_max": 164,
+   "distance_m": 126
+  },
   {
    "id": "healthconnect_8879b6a2-a556-3aeb-8ba7-da6dee2e2147",
    "type": "other",
@@ -3872,17 +3883,6 @@
    "hr_avg": 124,
    "hr_max": 137,
    "distance_m": 289
-  },
-  {
-   "id": "healthconnect_b840d849-6f59-3697-bcca-6a1ea54be5d5",
-   "type": "rowing",
-   "date": "2026-12-06",
-   "start": "08:32",
-   "end": "08:40",
-   "dur_min": 8,
-   "hr_avg": 160,
-   "hr_max": 194,
-   "distance_m": 12
   },
   {
    "id": "healthconnect_2454bad2-b33b-33bd-a28a-94462aecb3c0",
@@ -143934,7 +143934,7 @@
    ],
    [
     23,
-    50,
+    52,
     77
    ]
   ],
@@ -144572,54 +144572,96 @@
   ],
   "2026-12-06": [
    [
+    0,
+    50,
+    78
+   ],
+   [
+    1,
+    48,
+    69
+   ],
+   [
+    2,
+    48,
+    74
+   ],
+   [
+    3,
+    51,
+    79
+   ],
+   [
+    4,
+    50,
+    77
+   ],
+   [
+    5,
+    52,
+    94
+   ],
+   [
+    6,
+    50,
+    76
+   ],
+   [
     7,
-    81,
+    76,
     102
    ],
    [
     8,
-    120,
+    106,
     194
    ],
    [
     9,
-    132,
+    125,
     164
    ],
    [
     10,
-    82,
-    110
+    84,
+    122
    ],
    [
     11,
-    76,
-    104
+    78,
+    110
    ],
    [
     12,
-    68,
-    96
+    69,
+    126
    ],
    [
     13,
-    76,
-    112
+    74,
+    103
    ],
    [
     14,
-    79,
+    76,
     112
    ],
    [
     15,
-    79,
+    77,
     112
    ],
    [
     16,
-    73,
-    89
+    78,
+    122
+   ]
+  ],
+  "2026-12-07": [
+   [
+    5,
+    52,
+    84
    ]
   ]
  },
