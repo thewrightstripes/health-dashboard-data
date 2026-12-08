@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T15:44:57.517958+00:00",
+ "generated_at": "2026-12-08T17:45:00.008196+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -3924,10 +3924,10 @@
    "date": "2026-12-08",
    "burn_complete": false,
    "intake": {
-    "cal": 365,
-    "protein": 29,
-    "carbs": 2,
-    "fat": 24
+    "cal": 445,
+    "protein": 38,
+    "carbs": 3,
+    "fat": 28
    },
    "meals": [
     {
@@ -3947,6 +3947,15 @@
      "protein": 29,
      "carbs": 2,
      "fat": 24
+    },
+    {
+     "time": "11:04",
+     "type": "snack",
+     "summary": "Turkey jerky stick, 1 stick 28g (label)",
+     "cal": 80,
+     "protein": 9,
+     "carbs": 1,
+     "fat": 4
     }
    ],
    "burn_total": 653,
