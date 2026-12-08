@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T05:44:59.797797+00:00",
+ "generated_at": "2026-12-08T07:44:52.990883+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -3853,7 +3853,7 @@
   },
   {
    "date": "2026-12-07",
-   "burn_complete": false,
+   "burn_complete": true,
    "intake": {
     "cal": 1570,
     "protein": 155,
@@ -3907,8 +3907,17 @@
      "fat": 8
     }
    ],
-   "burn_total": 1568,
-   "burn_active": 455,
+   "burn_total": 1652,
+   "burn_active": 465,
+   "weight_lb": null
+  },
+  {
+   "date": "2026-12-08",
+   "burn_complete": false,
+   "intake": null,
+   "meals": [],
+   "burn_total": 87,
+   "burn_active": null,
    "weight_lb": null
   }
  ],
@@ -144793,6 +144802,11 @@
     22,
     75,
     108
+   ],
+   [
+    23,
+    71,
+    100
    ]
   ]
  },
