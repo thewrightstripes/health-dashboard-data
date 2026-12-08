@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T17:45:00.008196+00:00",
+ "generated_at": "2026-12-08T19:44:57.111866+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -3924,10 +3924,10 @@
    "date": "2026-12-08",
    "burn_complete": false,
    "intake": {
-    "cal": 445,
-    "protein": 38,
-    "carbs": 3,
-    "fat": 28
+    "cal": 1575,
+    "protein": 151,
+    "carbs": 32,
+    "fat": 91
    },
    "meals": [
     {
@@ -3956,10 +3956,19 @@
      "protein": 9,
      "carbs": 1,
      "fat": 4
+    },
+    {
+     "time": "13:00",
+     "type": "lunch",
+     "summary": "Lunch, Meta office cafeteria: grilled chicken (about 8 oz), 2 meatballs in tomato sauce, mussels and white fish, arugula and Brussels sprout salad, pumpkin seeds; left most of the roasted mushrooms and a few mussels (photo estimate, adjusted from after-photo)",
+     "cal": 1130,
+     "protein": 113,
+     "carbs": 29,
+     "fat": 63
     }
    ],
-   "burn_total": 653,
-   "burn_active": 101,
+   "burn_total": 952,
+   "burn_active": 166,
    "weight_lb": null
   }
  ],
@@ -144911,8 +144920,23 @@
    ],
    [
     9,
-    62,
+    63,
     95
+   ],
+   [
+    10,
+    66,
+    92
+   ],
+   [
+    11,
+    62,
+    92
+   ],
+   [
+    12,
+    58,
+    76
    ]
   ]
  },
