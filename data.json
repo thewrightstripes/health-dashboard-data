@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T17:45:01.584537+00:00",
+ "generated_at": "2026-12-09T19:45:02.540776+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -3993,10 +3993,10 @@
    "date": "2026-12-09",
    "burn_complete": false,
    "intake": {
-    "cal": 200,
-    "protein": 8,
-    "carbs": 25,
-    "fat": 10
+    "cal": 1770,
+    "protein": 142,
+    "carbs": 128,
+    "fat": 80
    },
    "meals": [
     {
@@ -4007,10 +4007,19 @@
      "protein": 8,
      "carbs": 25,
      "fat": 10
+    },
+    {
+     "time": "13:37",
+     "type": "lunch",
+     "summary": "Canned black milk tea, 1 can (label); Lunch, cafeteria tray (photo estimate): seasoned sliced chicken (about 6 oz) 330/45/4/15; yellow rice (about 1 cup) 210/4/45/2; roasted eggplant (2 small) 80/2/10/3; braised meat chunks with onions, two plates (about 11 oz) 700/75/8/40; cauliflower salad with pomegranate and tomato 150/5/18/7",
+     "cal": 1570,
+     "protein": 134,
+     "carbs": 103,
+     "fat": 70
     }
    ],
-   "burn_total": 667,
-   "burn_active": 45,
+   "burn_total": 949,
+   "burn_active": 115,
    "weight_lb": null
   }
  ],
@@ -145092,8 +145101,23 @@
    ],
    [
     10,
-    85,
-    106
+    61,
+    91
+   ],
+   [
+    11,
+    60,
+    96
+   ],
+   [
+    12,
+    60,
+    94
+   ],
+   [
+    13,
+    65,
+    102
    ]
   ]
  },
