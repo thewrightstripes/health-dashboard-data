@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T23:45:07.642794+00:00",
+ "generated_at": "2026-12-09T01:44:55.128144+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -3924,10 +3924,10 @@
    "date": "2026-12-08",
    "burn_complete": false,
    "intake": {
-    "cal": 1575,
-    "protein": 151,
-    "carbs": 32,
-    "fat": 91
+    "cal": 2095,
+    "protein": 190,
+    "carbs": 81,
+    "fat": 105
    },
    "meals": [
     {
@@ -3965,6 +3965,24 @@
      "protein": 113,
      "carbs": 29,
      "fat": 63
+    },
+    {
+     "time": "18:49",
+     "type": "dinner",
+     "summary": "Dinner: 1 small beef taco with pickled onion, white fish portion (about 4 oz) (photo estimate; charred greens removed Dec 8 \u2014 Paul: double counted from the previous plate)",
+     "cal": 330,
+     "protein": 37,
+     "carbs": 13,
+     "fat": 14
+    },
+    {
+     "time": "20:17",
+     "type": "dinner",
+     "summary": "Sierra Nevada NA beer x2 (estimate, about 95 cal each)",
+     "cal": 190,
+     "protein": 2,
+     "carbs": 36,
+     "fat": 0
     }
    ],
    "burn_total": 1407,
