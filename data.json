@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T15:45:05.459180+00:00",
+ "generated_at": "2026-12-09T17:45:01.584537+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -3992,10 +3992,25 @@
   {
    "date": "2026-12-09",
    "burn_complete": false,
-   "intake": null,
-   "meals": [],
-   "burn_total": 490,
-   "burn_active": 3,
+   "intake": {
+    "cal": 200,
+    "protein": 8,
+    "carbs": 25,
+    "fat": 10
+   },
+   "meals": [
+    {
+     "time": "12:00",
+     "type": "lunch",
+     "summary": "Peanut butter oat bites, 2 bites / 50g pack (label)",
+     "cal": 200,
+     "protein": 8,
+     "carbs": 25,
+     "fat": 10
+    }
+   ],
+   "burn_total": 667,
+   "burn_active": 45,
    "weight_lb": null
   }
  ],
@@ -145069,6 +145084,16 @@
     7,
     58,
     71
+   ],
+   [
+    9,
+    72,
+    110
+   ],
+   [
+    10,
+    85,
+    106
    ]
   ]
  },
