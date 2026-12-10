@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T17:44:49.231278+00:00",
+ "generated_at": "2026-12-10T19:44:52.618265+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -4025,10 +4025,34 @@
   {
    "date": "2026-12-10",
    "burn_complete": false,
-   "intake": null,
-   "meals": [],
-   "burn_total": 550,
-   "burn_active": 83,
+   "intake": {
+    "cal": 765,
+    "protein": 39,
+    "carbs": 77,
+    "fat": 33
+   },
+   "meals": [
+    {
+     "time": "07:00",
+     "type": "breakfast",
+     "summary": "Double cappuccino, 2% milk + half pump Torani (standing); Latte, 12 oz, whole milk, unsweetened (estimate); Blueberry donut, cake (estimate)",
+     "cal": 620,
+     "protein": 20,
+     "carbs": 70,
+     "fat": 28
+    },
+    {
+     "time": "10:48",
+     "type": "lunch",
+     "summary": "Quest Nacho Cheese protein chips, 1 bag (32g) (label); Bloom Energy, Strawberry Watermelon, 1 can (7.5 fl oz) (label)",
+     "cal": 145,
+     "protein": 19,
+     "carbs": 7,
+     "fat": 5
+    }
+   ],
+   "burn_total": 824,
+   "burn_active": 210,
    "weight_lb": 157.2
   }
  ],
@@ -145215,6 +145239,21 @@
     7,
     87,
     100
+   ],
+   [
+    8,
+    64,
+    81
+   ],
+   [
+    9,
+    68,
+    100
+   ],
+   [
+    10,
+    56,
+    76
    ]
   ]
  },
