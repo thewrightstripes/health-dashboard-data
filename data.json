@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T19:44:52.618265+00:00",
+ "generated_at": "2026-12-10T21:44:49.772373+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -4026,10 +4026,10 @@
    "date": "2026-12-10",
    "burn_complete": false,
    "intake": {
-    "cal": 765,
-    "protein": 39,
-    "carbs": 77,
-    "fat": 33
+    "cal": 2125,
+    "protein": 114,
+    "carbs": 113,
+    "fat": 134
    },
    "meals": [
     {
@@ -4049,10 +4049,19 @@
      "protein": 19,
      "carbs": 7,
      "fat": 5
+    },
+    {
+     "time": "12:22",
+     "type": "lunch",
+     "summary": "Lunch, cafeteria tray (photo estimate): roasted duck leg + thigh, skin-on (about 10 oz) 700/45/2/55; braised pork belly cubes (about 5 oz) 480/25/6/40; garlic green beans (about 1 cup) 60/2/10/3; cucumber salad (about 1 cup) 40/1/8/0; roasted eggplant (2 pieces) 80/2/10/3",
+     "cal": 1360,
+     "protein": 75,
+     "carbs": 36,
+     "fat": 101
     }
    ],
-   "burn_total": 824,
-   "burn_active": 210,
+   "burn_total": 1020,
+   "burn_active": 247,
    "weight_lb": 157.2
   }
  ],
@@ -145254,6 +145263,21 @@
     10,
     56,
     76
+   ],
+   [
+    11,
+    54,
+    75
+   ],
+   [
+    12,
+    63,
+    92
+   ],
+   [
+    13,
+    61,
+    83
    ]
   ]
  },
