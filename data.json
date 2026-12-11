@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T01:44:48.472259+00:00",
+ "generated_at": "2026-12-11T03:44:52.950104+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -4026,10 +4026,10 @@
    "date": "2026-12-10",
    "burn_complete": false,
    "intake": {
-    "cal": 2125,
-    "protein": 114,
-    "carbs": 113,
-    "fat": 134
+    "cal": 2675,
+    "protein": 126,
+    "carbs": 179,
+    "fat": 160
    },
    "meals": [
     {
@@ -4058,10 +4058,19 @@
      "protein": 75,
      "carbs": 36,
      "fat": 101
+    },
+    {
+     "time": "19:16",
+     "type": "dinner",
+     "summary": "Dinner (photo estimate): creamy orange soup, about 2 cups (tomato or curry based, identity uncertain) 350/6/30/22; naan, 1 small piece 200/6/36/4; lime wedge, negligible",
+     "cal": 550,
+     "protein": 12,
+     "carbs": 66,
+     "fat": 26
     }
    ],
-   "burn_total": 1237,
-   "burn_active": 271,
+   "burn_total": 1452,
+   "burn_active": 354,
    "weight_lb": 157.2
   }
  ],
@@ -145291,8 +145300,18 @@
    ],
    [
     16,
-    61,
-    84
+    60,
+    90
+   ],
+   [
+    17,
+    64,
+    93
+   ],
+   [
+    18,
+    56,
+    83
    ]
   ]
  },
