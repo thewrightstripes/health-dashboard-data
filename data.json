@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T15:44:58.804492+00:00",
+ "generated_at": "2026-12-11T17:44:53.386536+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -3631,7 +3631,7 @@
      "fat": 39
     }
    ],
-   "burn_total": 2878,
+   "burn_total": 2844,
    "burn_active": 353,
    "weight_lb": 158.0
   },
@@ -4069,18 +4069,42 @@
      "fat": 26
     }
    ],
-   "burn_total": 1860,
-   "burn_active": 398,
+   "burn_total": 2115,
+   "burn_active": 481,
    "weight_lb": 157.2
   },
   {
    "date": "2026-12-11",
    "burn_complete": false,
-   "intake": null,
-   "meals": [],
-   "burn_total": 413,
-   "burn_active": 24,
-   "weight_lb": null
+   "intake": {
+    "cal": 1178,
+    "protein": 86,
+    "carbs": 83,
+    "fat": 53
+   },
+   "meals": [
+    {
+     "time": "07:00",
+     "type": "snack",
+     "summary": "Double cappuccino, 2% milk + half pump Torani (standing)",
+     "cal": 110,
+     "protein": 6,
+     "carbs": 13,
+     "fat": 2
+    },
+    {
+     "time": "08:34",
+     "type": "breakfast",
+     "summary": "Breakfast, cafeteria tray (photo estimate): breakfast taco (flour tortilla, scrambled eggs, 2 bacon strips, cheddar, spinach) 450/26/26/28; salmon, about 3 oz 175/19/0/10; egg white frittata 63/7/2/2; chicken sausage patty 110/11/1/6.5; Greek yogurt bowl with mango and chia seeds 240/17/34/4; small shot, likely ginger (uncertain) 30/0/7/0",
+     "cal": 1068,
+     "protein": 80,
+     "carbs": 70,
+     "fat": 51
+    }
+   ],
+   "burn_total": 589,
+   "burn_active": 84,
+   "weight_lb": 157.6
   }
  ],
  "workouts": [
@@ -144595,7 +144619,7 @@
    ],
    [
     23,
-    52,
+    54,
     93
    ]
   ],
@@ -145264,7 +145288,7 @@
   "2026-12-10": [
    [
     7,
-    87,
+    86,
     100
    ],
    [
@@ -145274,28 +145298,28 @@
    ],
    [
     9,
-    68,
+    69,
     100
    ],
    [
     10,
-    56,
-    76
+    60,
+    100
    ],
    [
     11,
-    54,
-    75
+    56,
+    83
    ],
    [
     12,
-    63,
+    60,
     92
    ],
    [
     13,
-    62,
-    76
+    63,
+    91
    ],
    [
     14,
@@ -145309,18 +145333,18 @@
    ],
    [
     16,
-    60,
-    90
+    59,
+    84
    ],
    [
     17,
-    64,
+    62,
     93
    ],
    [
     18,
-    56,
-    83
+    60,
+    84
    ],
    [
     19,
@@ -145329,13 +145353,23 @@
    ],
    [
     20,
-    64,
+    62,
     90
    ],
    [
     21,
+    70,
+    84
+   ],
+   [
+    22,
+    50,
+    66
+   ],
+   [
+    23,
     48,
-    52
+    77
    ]
   ],
   "2026-12-11": [
@@ -145351,8 +145385,13 @@
    ],
    [
     6,
-    72,
-    95
+    81,
+    106
+   ],
+   [
+    7,
+    86,
+    115
    ]
   ]
  },
