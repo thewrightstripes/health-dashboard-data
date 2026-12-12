@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T19:45:00.397827+00:00",
+ "generated_at": "2026-12-12T21:45:00.906148+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -4137,10 +4137,10 @@
    "date": "2026-12-12",
    "burn_complete": false,
    "intake": {
-    "cal": 640,
-    "protein": 33,
-    "carbs": 67,
-    "fat": 28
+    "cal": 2200,
+    "protein": 94,
+    "carbs": 214,
+    "fat": 109
    },
    "meals": [
     {
@@ -4151,10 +4151,28 @@
      "protein": 33,
      "carbs": 67,
      "fat": 28
+    },
+    {
+     "time": "12:17",
+     "type": "lunch",
+     "summary": "Lunch, gyro plate (photo estimate): gyro meat, about 8 oz 560/40/8/40; yellow rice, about 1.5 cups 330/6/68/4; white sauce, about 1/4 cup 120/2/4/11; hummus with olive oil, about 1/2 cup 220/6/16/15; Greek salad with feta, about 1 cup 150/5/8/11",
+     "cal": 1380,
+     "protein": 59,
+     "carbs": 104,
+     "fat": 81
+    },
+    {
+     "time": "12:28",
+     "type": "lunch",
+     "summary": "Evolution Fresh juice (carrot, pineapple, orange, lemon, ginger), 1 bottle 450 mL (label)",
+     "cal": 180,
+     "protein": 2,
+     "carbs": 43,
+     "fat": 0
     }
    ],
-   "burn_total": 754,
-   "burn_active": 193,
+   "burn_total": 1039,
+   "burn_active": 310,
    "weight_lb": null
   }
  ],
@@ -145545,6 +145563,21 @@
     9,
     66,
     88
+   ],
+   [
+    10,
+    67,
+    95
+   ],
+   [
+    11,
+    61,
+    100
+   ],
+   [
+    12,
+    79,
+    105
    ]
   ]
  },
