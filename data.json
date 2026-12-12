@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T17:45:00.388837+00:00",
+ "generated_at": "2026-12-12T19:45:00.397827+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -4136,10 +4136,25 @@
   {
    "date": "2026-12-12",
    "burn_complete": false,
-   "intake": null,
-   "meals": [],
-   "burn_total": 543,
-   "burn_active": 24,
+   "intake": {
+    "cal": 640,
+    "protein": 33,
+    "carbs": 67,
+    "fat": 28
+   },
+   "meals": [
+    {
+     "time": "09:38",
+     "type": "breakfast",
+     "summary": "Breakfast: sausage kolache 350/12/35/18; iced coffee with cream and sugar 120/1/18/5; Remedy Organics Super Chai Fuel protein shake, 12 fl oz (label)",
+     "cal": 640,
+     "protein": 33,
+     "carbs": 67,
+     "fat": 28
+    }
+   ],
+   "burn_total": 754,
+   "burn_active": 193,
    "weight_lb": null
   }
  ],
@@ -145518,6 +145533,18 @@
     22,
     66,
     98
+   ]
+  ],
+  "2026-12-12": [
+   [
+    8,
+    70,
+    115
+   ],
+   [
+    9,
+    66,
+    88
    ]
   ]
  },
