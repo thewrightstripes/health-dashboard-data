@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T01:44:53.834260+00:00",
+ "generated_at": "2026-12-12T03:44:50.964293+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -4077,10 +4077,10 @@
    "date": "2026-12-11",
    "burn_complete": false,
    "intake": {
-    "cal": 2193,
-    "protein": 145,
-    "carbs": 130,
-    "fat": 118
+    "cal": 2733,
+    "protein": 179,
+    "carbs": 176,
+    "fat": 142
    },
    "meals": [
     {
@@ -4118,10 +4118,19 @@
      "protein": 59,
      "carbs": 47,
      "fat": 65
+    },
+    {
+     "time": "18:41",
+     "type": "dinner",
+     "summary": "Dinner (photo + Paul's correction): 3 lengua street tacos 510/33/39/24; grilled onion 30/1/7/0",
+     "cal": 540,
+     "protein": 34,
+     "carbs": 46,
+     "fat": 24
     }
    ],
-   "burn_total": 1378,
-   "burn_active": 253,
+   "burn_total": 1480,
+   "burn_active": 334,
    "weight_lb": 157.6
   }
  ],
@@ -145453,8 +145462,13 @@
    ],
    [
     16,
-    64,
-    90
+    59,
+    72
+   ],
+   [
+    17,
+    65,
+    93
    ]
   ]
  },
