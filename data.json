@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T21:45:01.556335+00:00",
+ "generated_at": "2026-12-13T23:45:07.275811+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -4188,10 +4188,10 @@
    "date": "2026-12-13",
    "burn_complete": false,
    "intake": {
-    "cal": 1102,
-    "protein": 75,
-    "carbs": 127,
-    "fat": 30
+    "cal": 1632,
+    "protein": 109,
+    "carbs": 164,
+    "fat": 59
    },
    "meals": [
     {
@@ -4202,6 +4202,15 @@
      "protein": 6,
      "carbs": 13,
      "fat": 2
+    },
+    {
+     "time": "07:00",
+     "type": "breakfast",
+     "summary": "Double cappuccino, 2% milk, half pump Torani (standing); Barebells Cookies & Cream protein bar",
+     "cal": 310,
+     "protein": 26,
+     "carbs": 29,
+     "fat": 9
     },
     {
      "time": "08:40",
@@ -4220,10 +4229,19 @@
      "protein": 47,
      "carbs": 51,
      "fat": 24
+    },
+    {
+     "time": "14:46",
+     "type": "snack",
+     "summary": "Shelled unsalted sunflower seeds, about 4 tbsp",
+     "cal": 220,
+     "protein": 8,
+     "carbs": 8,
+     "fat": 20
     }
    ],
-   "burn_total": 857,
-   "burn_active": 77,
+   "burn_total": 1057,
+   "burn_active": 144,
    "weight_lb": null
   }
  ],
@@ -158708,6 +158726,21 @@
     11,
     78,
     124
+   ],
+   [
+    12,
+    72,
+    87
+   ],
+   [
+    13,
+    66,
+    113
+   ],
+   [
+    14,
+    73,
+    91
    ]
   ]
  },
