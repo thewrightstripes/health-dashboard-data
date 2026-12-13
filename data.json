@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T19:44:57.140650+00:00",
+ "generated_at": "2026-12-13T21:45:01.556335+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -4188,10 +4188,10 @@
    "date": "2026-12-13",
    "burn_complete": false,
    "intake": {
-    "cal": 482,
-    "protein": 28,
-    "carbs": 76,
-    "fat": 6
+    "cal": 1102,
+    "protein": 75,
+    "carbs": 127,
+    "fat": 30
    },
    "meals": [
     {
@@ -4211,10 +4211,19 @@
      "protein": 22,
      "carbs": 63,
      "fat": 4
+    },
+    {
+     "time": "12:47",
+     "type": "lunch",
+     "summary": "Lunch (photo estimate): shrimp ceviche, about 8 oz shrimp 240/42/8/3; avocado, about 1/2 120/1/6/11; cucumber, onion, tomato, lime 30/1/6/0; tortilla chips, about 1.5 oz 210/3/27/10; salsa 20/0/4/0",
+     "cal": 620,
+     "protein": 47,
+     "carbs": 51,
+     "fat": 24
     }
    ],
-   "burn_total": 565,
-   "burn_active": 8,
+   "burn_total": 857,
+   "burn_active": 77,
    "weight_lb": null
   }
  ],
@@ -158689,6 +158698,16 @@
     9,
     54,
     78
+   ],
+   [
+    10,
+    71,
+    112
+   ],
+   [
+    11,
+    78,
+    124
    ]
   ]
  },
