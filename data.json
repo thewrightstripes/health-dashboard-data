@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T19:45:15.479305+00:00",
+ "generated_at": "2026-12-14T21:45:00.700461+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -4266,10 +4266,10 @@
    "date": "2026-12-14",
    "burn_complete": false,
    "intake": {
-    "cal": 926,
-    "protein": 77,
-    "carbs": 100,
-    "fat": 26
+    "cal": 1806,
+    "protein": 144,
+    "carbs": 126,
+    "fat": 82
    },
    "meals": [
     {
@@ -4298,10 +4298,19 @@
      "protein": 28,
      "carbs": 12,
      "fat": 2
+    },
+    {
+     "time": "12:22",
+     "type": "lunch",
+     "summary": "Lunch (photo estimate): roasted skin-on chicken, about 8 oz meat 480/52/0/28; roasted Brussels sprouts, about 1 cup 180/6/18/10; greens and cucumber salad with chopped egg and dressing 220/9/8/18",
+     "cal": 880,
+     "protein": 67,
+     "carbs": 26,
+     "fat": 56
     }
    ],
-   "burn_total": 515,
-   "burn_active": 210,
+   "burn_total": 686,
+   "burn_active": 246,
    "weight_lb": null
   }
  ],
@@ -158902,8 +158911,18 @@
    ],
    [
     10,
-    54,
+    56,
     86
+   ],
+   [
+    11,
+    56,
+    92
+   ],
+   [
+    12,
+    62,
+    98
    ]
   ]
  },
