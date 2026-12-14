@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T21:45:00.700461+00:00",
+ "generated_at": "2026-12-14T23:46:55.721491+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -4266,10 +4266,10 @@
    "date": "2026-12-14",
    "burn_complete": false,
    "intake": {
-    "cal": 1806,
-    "protein": 144,
-    "carbs": 126,
-    "fat": 82
+    "cal": 1946,
+    "protein": 163,
+    "carbs": 131,
+    "fat": 87
    },
    "meals": [
     {
@@ -4307,10 +4307,19 @@
      "protein": 67,
      "carbs": 26,
      "fat": 56
+    },
+    {
+     "time": "14:58",
+     "type": "snack",
+     "summary": "Quest protein chips, 1 package (typical label, flavor not stated)",
+     "cal": 140,
+     "protein": 19,
+     "carbs": 5,
+     "fat": 5
     }
    ],
-   "burn_total": 686,
-   "burn_active": 246,
+   "burn_total": 806,
+   "burn_active": 249,
    "weight_lb": null
   }
  ],
@@ -158923,6 +158932,16 @@
     12,
     62,
     98
+   ],
+   [
+    13,
+    62,
+    93
+   ],
+   [
+    14,
+    58,
+    78
    ]
   ]
  },
