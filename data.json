@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T01:45:09.178967+00:00",
+ "generated_at": "2026-12-14T03:45:00.610613+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -4188,10 +4188,10 @@
    "date": "2026-12-13",
    "burn_complete": false,
    "intake": {
-    "cal": 1632,
-    "protein": 109,
-    "carbs": 164,
-    "fat": 59
+    "cal": 2372,
+    "protein": 161,
+    "carbs": 253,
+    "fat": 78
    },
    "meals": [
     {
@@ -4238,10 +4238,28 @@
      "protein": 8,
      "carbs": 8,
      "fat": 20
+    },
+    {
+     "time": "19:16",
+     "type": "dinner",
+     "summary": "Dinner (photo estimate): fried rice with peas, carrots, scallions, about 1.5 cups 480/9/78/14; sliced grilled chicken breast, about 5 oz 230/43/0/5",
+     "cal": 710,
+     "protein": 52,
+     "carbs": 78,
+     "fat": 19
+    },
+    {
+     "time": "19:22",
+     "type": "snack",
+     "summary": "Hiyo seltzer, 1 can (label)",
+     "cal": 30,
+     "protein": 0,
+     "carbs": 11,
+     "fat": 0
     }
    ],
-   "burn_total": 1269,
-   "burn_active": 211,
+   "burn_total": 1492,
+   "burn_active": 310,
    "weight_lb": null
   }
  ],
@@ -158751,6 +158769,21 @@
     16,
     70,
     123
+   ],
+   [
+    17,
+    81,
+    119
+   ],
+   [
+    18,
+    81,
+    106
+   ],
+   [
+    19,
+    85,
+    92
    ]
   ]
  },
