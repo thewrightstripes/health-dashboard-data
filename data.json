@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T17:44:49.279986+00:00",
+ "generated_at": "2026-12-14T19:45:15.479305+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -4266,10 +4266,10 @@
    "date": "2026-12-14",
    "burn_complete": false,
    "intake": {
-    "cal": 776,
-    "protein": 49,
-    "carbs": 88,
-    "fat": 24
+    "cal": 926,
+    "protein": 77,
+    "carbs": 100,
+    "fat": 26
    },
    "meals": [
     {
@@ -4289,10 +4289,19 @@
      "protein": 43,
      "carbs": 75,
      "fat": 22
+    },
+    {
+     "time": "10:11",
+     "type": "breakfast",
+     "summary": "David protein bar, 1 bar 62g (label)",
+     "cal": 150,
+     "protein": 28,
+     "carbs": 12,
+     "fat": 2
     }
    ],
-   "burn_total": 372,
-   "burn_active": 176,
+   "burn_total": 515,
+   "burn_active": 210,
    "weight_lb": null
   }
  ],
@@ -158885,6 +158894,16 @@
     8,
     66,
     97
+   ],
+   [
+    9,
+    62,
+    109
+   ],
+   [
+    10,
+    54,
+    86
    ]
   ]
  },
