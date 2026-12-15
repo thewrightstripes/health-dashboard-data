@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T15:44:54.550289+00:00",
+ "generated_at": "2026-12-15T17:45:03.366944+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -4335,10 +4335,10 @@
    "date": "2026-12-15",
    "burn_complete": false,
    "intake": {
-    "cal": 330,
-    "protein": 18,
-    "carbs": 13,
-    "fat": 24
+    "cal": 530,
+    "protein": 30,
+    "carbs": 37,
+    "fat": 31
    },
    "meals": [
     {
@@ -4358,10 +4358,19 @@
      "protein": 9,
      "carbs": 1,
      "fat": 4
+    },
+    {
+     "time": "08:14",
+     "type": "breakfast",
+     "summary": "Greek yogurt cup 5.3 oz (label)",
+     "cal": 200,
+     "protein": 12,
+     "carbs": 24,
+     "fat": 7
     }
    ],
-   "burn_total": null,
-   "burn_active": null,
+   "burn_total": 685,
+   "burn_active": 110,
    "weight_lb": null
   }
  ],
@@ -159077,6 +159086,18 @@
     20,
     124,
     162
+   ]
+  ],
+  "2026-12-15": [
+   [
+    7,
+    89,
+    132
+   ],
+   [
+    8,
+    75,
+    121
    ]
   ]
  },
