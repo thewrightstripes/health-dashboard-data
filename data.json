@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T01:45:02.395353+00:00",
+ "generated_at": "2026-12-15T03:45:11.431145+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -4266,10 +4266,10 @@
    "date": "2026-12-14",
    "burn_complete": false,
    "intake": {
-    "cal": 1946,
-    "protein": 163,
-    "carbs": 131,
-    "fat": 87
+    "cal": 2396,
+    "protein": 182,
+    "carbs": 175,
+    "fat": 112
    },
    "meals": [
     {
@@ -4316,10 +4316,19 @@
      "protein": 19,
      "carbs": 5,
      "fat": 5
+    },
+    {
+     "time": "19:07",
+     "type": "dinner",
+     "summary": "Dinner (photo, Paul named): 1 whole avocado 240/3/13/22; 1 tuna pouch 90/14/7/1; 8 round water crackers 120/2/24/2",
+     "cal": 450,
+     "protein": 19,
+     "carbs": 44,
+     "fat": 25
     }
    ],
-   "burn_total": 978,
-   "burn_active": 291,
+   "burn_total": 1102,
+   "burn_active": 345,
    "weight_lb": null
   }
  ],
@@ -158952,6 +158961,11 @@
     16,
     66,
     104
+   ],
+   [
+    17,
+    67,
+    119
    ]
   ]
  },
