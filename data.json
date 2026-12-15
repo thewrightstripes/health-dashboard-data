@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T13:45:16.058266+00:00",
+ "generated_at": "2026-12-15T15:44:54.550289+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -3916,7 +3916,7 @@
      "fat": 60
     }
    ],
-   "burn_total": 2407,
+   "burn_total": 2373,
    "burn_active": 599,
    "weight_lb": null
   },
@@ -4264,7 +4264,7 @@
   },
   {
    "date": "2026-12-14",
-   "burn_complete": false,
+   "burn_complete": true,
    "intake": {
     "cal": 2396,
     "protein": 182,
@@ -4327,12 +4327,56 @@
      "fat": 25
     }
    ],
-   "burn_total": 1349,
-   "burn_active": 421,
+   "burn_total": 2478,
+   "burn_active": 515,
+   "weight_lb": null
+  },
+  {
+   "date": "2026-12-15",
+   "burn_complete": false,
+   "intake": {
+    "cal": 330,
+    "protein": 18,
+    "carbs": 13,
+    "fat": 24
+   },
+   "meals": [
+    {
+     "time": "07:18",
+     "type": "breakfast",
+     "summary": "Double Americano (instead of standing cappuccino); Raw unsalted almonds, handful about 1 oz; Salted pistachios, a few, about 0.5 oz",
+     "cal": 250,
+     "protein": 9,
+     "carbs": 12,
+     "fat": 20
+    },
+    {
+     "time": "07:19",
+     "type": "snack",
+     "summary": "Turkey jerky, 1 serving 28g (label)",
+     "cal": 80,
+     "protein": 9,
+     "carbs": 1,
+     "fat": 4
+    }
+   ],
+   "burn_total": null,
+   "burn_active": null,
    "weight_lb": null
   }
  ],
  "workouts": [
+  {
+   "id": "healthconnect_d4422695-192b-3f88-bc9e-770aaabd37a1",
+   "type": "other",
+   "date": "2026-12-14",
+   "start": "20:27",
+   "end": "20:37",
+   "dur_min": 11,
+   "hr_avg": 152,
+   "hr_max": 162,
+   "distance_m": 420
+  },
   {
    "id": "healthconnect_da8dbbe8-56a7-30f2-85cf-2d41caf57ad3",
    "type": "other",
@@ -4343,6 +4387,17 @@
    "hr_avg": 119,
    "hr_max": 143,
    "distance_m": 91
+  },
+  {
+   "id": "healthconnect_d64ea125-2da7-3fe8-b3e3-3d1ca798e21a",
+   "type": "other",
+   "date": "2026-12-14",
+   "start": "20:08",
+   "end": "20:11",
+   "dur_min": 3,
+   "hr_avg": 117,
+   "hr_max": 124,
+   "distance_m": 18
   },
   {
    "id": "healthconnect_39105c94-00a4-356e-aa39-6e7da3c7c3c5",
@@ -158919,13 +158974,43 @@
   ],
   "2026-12-14": [
    [
+    0,
+    46,
+    73
+   ],
+   [
+    1,
+    47,
+    71
+   ],
+   [
+    2,
+    48,
+    82
+   ],
+   [
+    3,
+    46,
+    76
+   ],
+   [
+    4,
+    46,
+    71
+   ],
+   [
+    5,
+    48,
+    68
+   ],
+   [
     6,
-    70,
+    69,
     92
    ],
    [
     7,
-    73,
+    77,
     95
    ],
    [
@@ -158940,17 +159025,17 @@
    ],
    [
     10,
-    56,
+    57,
     86
    ],
    [
     11,
-    56,
+    55,
     92
    ],
    [
     12,
-    62,
+    60,
     98
    ],
    [
@@ -158960,38 +159045,38 @@
    ],
    [
     14,
-    59,
+    58,
     78
    ],
    [
     15,
-    57,
-    83
+    58,
+    87
    ],
    [
     16,
-    66,
+    65,
     104
    ],
    [
     17,
-    67,
+    66,
     119
    ],
    [
     18,
     58,
-    91
+    95
    ],
    [
     19,
-    74,
+    70,
     106
    ],
    [
     20,
-    121,
-    154
+    124,
+    162
    ]
   ]
  },
