@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T03:45:11.431145+00:00",
+ "generated_at": "2026-12-15T05:45:02.183387+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -4327,12 +4327,23 @@
      "fat": 25
     }
    ],
-   "burn_total": 1102,
-   "burn_active": 345,
+   "burn_total": 1349,
+   "burn_active": 421,
    "weight_lb": null
   }
  ],
  "workouts": [
+  {
+   "id": "healthconnect_da8dbbe8-56a7-30f2-85cf-2d41caf57ad3",
+   "type": "other",
+   "date": "2026-12-14",
+   "start": "20:13",
+   "end": "20:25",
+   "dur_min": 12,
+   "hr_avg": 119,
+   "hr_max": 143,
+   "distance_m": 91
+  },
   {
    "id": "healthconnect_39105c94-00a4-356e-aa39-6e7da3c7c3c5",
    "type": "swimming",
@@ -158966,6 +158977,21 @@
     17,
     67,
     119
+   ],
+   [
+    18,
+    58,
+    91
+   ],
+   [
+    19,
+    74,
+    106
+   ],
+   [
+    20,
+    121,
+    154
    ]
   ]
  },
