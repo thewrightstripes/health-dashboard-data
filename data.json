@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T23:45:05.862904+00:00",
+ "generated_at": "2026-12-16T01:45:15.935245+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -4335,10 +4335,10 @@
    "date": "2026-12-15",
    "burn_complete": false,
    "intake": {
-    "cal": 1020,
-    "protein": 59,
-    "carbs": 107,
-    "fat": 42
+    "cal": 1160,
+    "protein": 87,
+    "carbs": 110,
+    "fat": 43
    },
    "meals": [
     {
@@ -4385,6 +4385,15 @@
      "protein": 1,
      "carbs": 8,
      "fat": 5
+    },
+    {
+     "time": "16:18",
+     "type": "snack",
+     "summary": "Protein shake, Transparent Labs whey isolate S'Mores 1 scoop",
+     "cal": 140,
+     "protein": 28,
+     "carbs": 3,
+     "fat": 1
     }
    ],
    "burn_total": 1190,
