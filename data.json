@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T19:45:12.832277+00:00",
+ "generated_at": "2026-12-16T21:44:57.466419+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -4413,10 +4413,10 @@
    "date": "2026-12-16",
    "burn_complete": false,
    "intake": {
-    "cal": 570,
-    "protein": 71,
-    "carbs": 46,
-    "fat": 12
+    "cal": 1620,
+    "protein": 133,
+    "carbs": 122,
+    "fat": 68
    },
    "meals": [
     {
@@ -4436,10 +4436,19 @@
      "protein": 65,
      "carbs": 33,
      "fat": 10
+    },
+    {
+     "time": "12:06",
+     "type": "lunch",
+     "summary": "Lunch photo estimate: chicken thigh in orange curry-style sauce, lentil dal bowl, arugula and beet salad, roasted cauliflower, okra fried with chickpea flour",
+     "cal": 1050,
+     "protein": 62,
+     "carbs": 76,
+     "fat": 56
     }
    ],
-   "burn_total": 623,
-   "burn_active": 117,
+   "burn_total": 871,
+   "burn_active": 168,
    "weight_lb": null
   }
  ],
@@ -159275,6 +159284,16 @@
     8,
     66,
     108
+   ],
+   [
+    9,
+    66,
+    101
+   ],
+   [
+    10,
+    58,
+    87
    ]
   ]
  },
