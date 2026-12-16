@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T15:45:03.408246+00:00",
+ "generated_at": "2026-12-16T17:44:50.470653+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -3985,7 +3985,7 @@
      "fat": 0
     }
    ],
-   "burn_total": 2528,
+   "burn_total": 2492,
    "burn_active": 560,
    "weight_lb": null
   },
@@ -4405,21 +4405,56 @@
      "fat": 38
     }
    ],
-   "burn_total": 2135,
-   "burn_active": 381,
+   "burn_total": 2933,
+   "burn_active": 457,
    "weight_lb": null
   },
   {
    "date": "2026-12-16",
    "burn_complete": false,
-   "intake": null,
-   "meals": [],
-   "burn_total": 466,
-   "burn_active": 8,
+   "intake": {
+    "cal": 570,
+    "protein": 71,
+    "carbs": 46,
+    "fat": 12
+   },
+   "meals": [
+    {
+     "time": "07:00",
+     "type": "snack",
+     "summary": "Double cappuccino with 2% milk, half pump Torani syrup (standing usual)",
+     "cal": 110,
+     "protein": 6,
+     "carbs": 13,
+     "fat": 2
+    },
+    {
+     "time": "08:35",
+     "type": "breakfast",
+     "summary": "Chobani Greek Yogurt Strawberry on the Bottom, 5.3 oz cup (label); Chobani Greek Yogurt Nonfat Plain, 5.3 oz cup (label); Wilcox cage-free hard-boiled eggs, 2 (label 60 cal each); David protein bar, Blueberry Pie (label)",
+     "cal": 460,
+     "protein": 65,
+     "carbs": 33,
+     "fat": 10
+    }
+   ],
+   "burn_total": 623,
+   "burn_active": 117,
    "weight_lb": null
   }
  ],
  "workouts": [
+  {
+   "id": "healthconnect_c07490d2-4743-312e-945d-1668a591175b",
+   "type": "other",
+   "date": "2026-12-15",
+   "start": "17:00",
+   "end": "17:57",
+   "dur_min": 57,
+   "hr_avg": 130,
+   "hr_max": 172,
+   "distance_m": 344
+  },
   {
    "id": "healthconnect_d4422695-192b-3f88-bc9e-770aaabd37a1",
    "type": "other",
@@ -158502,8 +158537,8 @@
    ],
    [
     23,
-    51,
-    87
+    50,
+    66
    ]
   ],
   "2026-12-09": [
@@ -159136,53 +159171,63 @@
   "2026-12-15": [
    [
     7,
-    89,
-    132
+    88,
+    143
    ],
    [
     8,
-    75,
-    121
+    81,
+    132
    ],
    [
     9,
-    62,
-    93
+    68,
+    121
    ],
    [
     10,
-    66,
+    63,
     102
    ],
    [
     11,
-    61,
-    84
+    60,
+    77
    ],
    [
     12,
-    78,
-    116
+    80,
+    132
    ],
    [
     13,
-    66,
+    68,
     97
    ],
    [
     14,
-    63,
+    64,
     93
    ],
    [
+    15,
+    64,
+    113
+   ],
+   [
+    16,
+    62,
+    111
+   ],
+   [
     17,
-    122,
-    170
+    130,
+    172
    ],
    [
     18,
-    93,
-    110
+    100,
+    149
    ],
    [
     19,
@@ -159193,6 +159238,21 @@
     20,
     76,
     108
+   ],
+   [
+    21,
+    67,
+    107
+   ],
+   [
+    22,
+    58,
+    83
+   ],
+   [
+    23,
+    54,
+    80
    ]
   ],
   "2026-12-16": [
@@ -159205,6 +159265,16 @@
     5,
     51,
     73
+   ],
+   [
+    7,
+    70,
+    88
+   ],
+   [
+    8,
+    66,
+    108
    ]
   ]
  },
