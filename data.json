@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T02:14:33.188633+00:00",
+ "generated_at": "2026-12-17T02:19:53.830324+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -4413,10 +4413,10 @@
    "date": "2026-12-16",
    "burn_complete": false,
    "intake": {
-    "cal": 1810,
-    "protein": 135,
-    "carbs": 168,
-    "fat": 68
+    "cal": 2940,
+    "protein": 208,
+    "carbs": 250,
+    "fat": 116
    },
    "meals": [
     {
@@ -4454,6 +4454,15 @@
      "protein": 2,
      "carbs": 46,
      "fat": 0
+    },
+    {
+     "time": "18:14",
+     "type": "dinner",
+     "summary": "Dinner leftovers photo estimate: grilled meat strips, black beans, sauteed peppers and onions, about half an avocado, leftover enchilada piece",
+     "cal": 1130,
+     "protein": 73,
+     "carbs": 82,
+     "fat": 48
     }
    ],
    "burn_total": 1365,
