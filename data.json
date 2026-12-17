@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T01:44:59.408950+00:00",
+ "generated_at": "2026-12-17T02:14:33.188633+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -4335,10 +4335,10 @@
    "date": "2026-12-15",
    "burn_complete": true,
    "intake": {
-    "cal": 2040,
-    "protein": 142,
-    "carbs": 186,
-    "fat": 81
+    "cal": 2320,
+    "protein": 146,
+    "carbs": 214,
+    "fat": 97
    },
    "meals": [
     {
@@ -4398,11 +4398,11 @@
     {
      "time": "18:47",
      "type": "dinner",
-     "summary": "Dinner photo estimate: beef taco with beans and guacamole, chicken taco (part already eaten, counted whole), tortilla chips, half rajas enchilada con mole; leftover chips and guacamole not eaten, deducted",
-     "cal": 880,
-     "protein": 55,
-     "carbs": 76,
-     "fat": 38
+     "summary": "Dinner photo estimate: beef taco with beans and guacamole, chicken taco (part already eaten, counted whole), tortilla chips, half rajas enchilada con mole, plus an extra serving of chips and guacamole (corrected Dec 16: original plate fully eaten, after photo was the extra serving)",
+     "cal": 1160,
+     "protein": 59,
+     "carbs": 104,
+     "fat": 54
     }
    ],
    "burn_total": 2933,
@@ -4456,8 +4456,8 @@
      "fat": 0
     }
    ],
-   "burn_total": 1248,
-   "burn_active": 230,
+   "burn_total": 1365,
+   "burn_active": 293,
    "weight_lb": null
   }
  ],
@@ -159326,8 +159326,13 @@
    ],
    [
     16,
-    63,
-    90
+    65,
+    99
+   ],
+   [
+    17,
+    71,
+    102
    ]
   ]
  },
