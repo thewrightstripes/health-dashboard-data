@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T21:45:34.208289+00:00",
+ "generated_at": "2026-12-17T23:45:35.901108+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -4473,10 +4473,10 @@
    "date": "2026-12-17",
    "burn_complete": false,
    "intake": {
-    "cal": 1939,
-    "protein": 164,
-    "carbs": 204,
-    "fat": 51
+    "cal": 2179,
+    "protein": 173,
+    "carbs": 216,
+    "fat": 70
    },
    "meals": [
     {
@@ -4505,10 +4505,19 @@
      "protein": 116,
      "carbs": 132,
      "fat": 39
+    },
+    {
+     "time": "14:34",
+     "type": "snack",
+     "summary": "Snack photo estimate: shelled pistachios, about 1.5 oz",
+     "cal": 240,
+     "protein": 9,
+     "carbs": 12,
+     "fat": 19
     }
    ],
-   "burn_total": 944,
-   "burn_active": 141,
+   "burn_total": 1050,
+   "burn_active": 151,
    "weight_lb": null
   }
  ],
@@ -164771,8 +164780,18 @@
    ],
    [
     12,
-    67,
-    94
+    59,
+    79
+   ],
+   [
+    13,
+    60,
+    104
+   ],
+   [
+    14,
+    59,
+    71
    ]
   ]
  },
