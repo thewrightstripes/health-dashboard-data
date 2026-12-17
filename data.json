@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T17:44:51.216826+00:00",
+ "generated_at": "2026-12-17T19:45:45.503907+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -4498,8 +4498,8 @@
      "fat": 10
     }
    ],
-   "burn_total": 666,
-   "burn_active": 99,
+   "burn_total": 778,
+   "burn_active": 103,
    "weight_lb": null
   }
  ],
@@ -159473,8 +159473,13 @@
    ],
    [
     8,
-    85,
+    77,
     110
+   ],
+   [
+    9,
+    61,
+    92
    ]
   ]
  },
