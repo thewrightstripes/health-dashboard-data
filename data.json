@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T19:45:08.430130+00:00",
+ "generated_at": "2026-12-18T21:45:47.837190+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -4533,10 +4533,10 @@
    "date": "2026-12-18",
    "burn_complete": false,
    "intake": {
-    "cal": 785,
-    "protein": 69,
-    "carbs": 42,
-    "fat": 33
+    "cal": 2045,
+    "protein": 157,
+    "carbs": 138,
+    "fat": 89
    },
    "meals": [
     {
@@ -4556,10 +4556,28 @@
      "protein": 63,
      "carbs": 29,
      "fat": 31
+    },
+    {
+     "time": "12:19",
+     "type": "lunch",
+     "summary": "Lunch photo estimate: 2 seared tuna tacos on corn tortillas with slaw and sauce; cochinita pibil about 6 oz with salsa and pickled onion; sauteed zucchini and vegetables",
+     "cal": 880,
+     "protein": 82,
+     "carbs": 44,
+     "fat": 40
+    },
+    {
+     "time": "12:45",
+     "type": "lunch",
+     "summary": "Snack photo estimate: large oatmeal cookie with nuts",
+     "cal": 380,
+     "protein": 6,
+     "carbs": 52,
+     "fat": 16
     }
    ],
-   "burn_total": 717,
-   "burn_active": 142,
+   "burn_total": 992,
+   "burn_active": 197,
    "weight_lb": 155.6
   }
  ],
@@ -164940,8 +164958,23 @@
    ],
    [
     10,
-    57,
+    58,
+    87
+   ],
+   [
+    11,
+    56,
     77
+   ],
+   [
+    12,
+    66,
+    103
+   ],
+   [
+    13,
+    62,
+    75
    ]
   ]
  },
