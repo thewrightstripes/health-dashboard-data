@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T15:45:00.806106+00:00",
+ "generated_at": "2026-12-18T17:44:49.704825+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -4471,7 +4471,7 @@
   },
   {
    "date": "2026-12-17",
-   "burn_complete": false,
+   "burn_complete": true,
    "intake": {
     "cal": 2479,
     "protein": 181,
@@ -4528,6 +4528,39 @@
    "burn_total": 2734,
    "burn_active": 452,
    "weight_lb": 156.8
+  },
+  {
+   "date": "2026-12-18",
+   "burn_complete": false,
+   "intake": {
+    "cal": 785,
+    "protein": 69,
+    "carbs": 42,
+    "fat": 33
+   },
+   "meals": [
+    {
+     "time": "07:00",
+     "type": "snack",
+     "summary": "Double cappuccino with 2% milk, half pump Torani syrup (standing usual)",
+     "cal": 110,
+     "protein": 6,
+     "carbs": 13,
+     "fat": 2
+    },
+    {
+     "time": "08:38",
+     "type": "breakfast",
+     "summary": "Breakfast photo estimate: cooked salmon about 7 oz with capers; egg white vegetable frittata, 2 slices; 5 large strawberries; sauteed spinach and cucumber slices",
+     "cal": 675,
+     "protein": 63,
+     "carbs": 29,
+     "fat": 31
+    }
+   ],
+   "burn_total": 465,
+   "burn_active": 76,
+   "weight_lb": 155.6
   }
  ],
  "workouts": [
@@ -164857,6 +164890,38 @@
     23,
     52,
     83
+   ]
+  ],
+  "2026-12-18": [
+   [
+    1,
+    52,
+    82
+   ],
+   [
+    2,
+    48,
+    78
+   ],
+   [
+    3,
+    48,
+    73
+   ],
+   [
+    4,
+    51,
+    80
+   ],
+   [
+    5,
+    54,
+    105
+   ],
+   [
+    6,
+    79,
+    100
    ]
   ]
  },
