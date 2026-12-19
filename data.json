@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T19:45:19.334086+00:00",
+ "generated_at": "2026-12-19T21:45:07.603553+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -4593,10 +4593,10 @@
    "date": "2026-12-19",
    "burn_complete": false,
    "intake": {
-    "cal": 600,
-    "protein": 40,
-    "carbs": 54,
-    "fat": 22
+    "cal": 1590,
+    "protein": 72,
+    "carbs": 165,
+    "fat": 70
    },
    "meals": [
     {
@@ -4625,10 +4625,19 @@
      "protein": 15,
      "carbs": 32,
      "fat": 0
+    },
+    {
+     "time": "13:18",
+     "type": "lunch",
+     "summary": "Macaron and a chocolate chip cookie; Lunch photo estimate: pepperoni pizza, about 2 square slices cut into pieces",
+     "cal": 990,
+     "protein": 32,
+     "carbs": 111,
+     "fat": 48
     }
    ],
-   "burn_total": 670,
-   "burn_active": 85,
+   "burn_total": 847,
+   "burn_active": 136,
    "weight_lb": null
   }
  ],
@@ -165093,6 +165102,11 @@
     7,
     50,
     55
+   ],
+   [
+    12,
+    74,
+    87
    ]
   ]
  },
