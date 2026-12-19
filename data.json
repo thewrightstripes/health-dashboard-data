@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T15:45:13.912869+00:00",
+ "generated_at": "2026-12-19T17:45:23.389694+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -4592,10 +4592,43 @@
   {
    "date": "2026-12-19",
    "burn_complete": false,
-   "intake": null,
-   "meals": [],
-   "burn_total": 429,
-   "burn_active": null,
+   "intake": {
+    "cal": 600,
+    "protein": 40,
+    "carbs": 54,
+    "fat": 22
+   },
+   "meals": [
+    {
+     "time": "07:00",
+     "type": "snack",
+     "summary": "Double cappuccino with 2% milk, half pump Torani syrup (standing usual)",
+     "cal": 110,
+     "protein": 6,
+     "carbs": 13,
+     "fat": 2
+    },
+    {
+     "time": "07:55",
+     "type": "breakfast",
+     "summary": "Breakfast photo estimate: 2 egg bites with bacon/ham and cheese",
+     "cal": 300,
+     "protein": 19,
+     "carbs": 9,
+     "fat": 20
+    },
+    {
+     "time": "08:55",
+     "type": "breakfast",
+     "summary": "Snack photo estimate: Greek yogurt about 3/4 cup with blueberries about 3/4 cup",
+     "cal": 190,
+     "protein": 15,
+     "carbs": 32,
+     "fat": 0
+    }
+   ],
+   "burn_total": 572,
+   "burn_active": 45,
    "weight_lb": null
   }
  ],
@@ -165055,6 +165088,11 @@
     3,
     50,
     80
+   ],
+   [
+    7,
+    50,
+    55
    ]
   ]
  },
