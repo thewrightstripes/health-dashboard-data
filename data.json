@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T03:44:53.110878+00:00",
+ "generated_at": "2026-12-19T05:44:51.529252+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -4533,10 +4533,10 @@
    "date": "2026-12-18",
    "burn_complete": false,
    "intake": {
-    "cal": 2045,
-    "protein": 157,
-    "carbs": 138,
-    "fat": 89
+    "cal": 2705,
+    "protein": 172,
+    "carbs": 213,
+    "fat": 121
    },
    "meals": [
     {
@@ -4574,6 +4574,15 @@
      "protein": 6,
      "carbs": 52,
      "fat": 16
+    },
+    {
+     "time": "21:35",
+     "type": "snack",
+     "summary": "Dinner at the movies (Paul reported): hot dog, half a small popcorn, handful of Nerds Gummy Clusters, Topo Chico lime",
+     "cal": 660,
+     "protein": 15,
+     "carbs": 75,
+     "fat": 32
     }
    ],
    "burn_total": 1538,
