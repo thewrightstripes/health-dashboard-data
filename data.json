@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T21:45:07.603553+00:00",
+ "generated_at": "2026-12-19T23:45:00.365688+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -4593,10 +4593,10 @@
    "date": "2026-12-19",
    "burn_complete": false,
    "intake": {
-    "cal": 1590,
-    "protein": 72,
-    "carbs": 165,
-    "fat": 70
+    "cal": 1790,
+    "protein": 92,
+    "carbs": 179,
+    "fat": 79
    },
    "meals": [
     {
@@ -4634,10 +4634,19 @@
      "protein": 32,
      "carbs": 111,
      "fat": 48
+    },
+    {
+     "time": "15:02",
+     "type": "snack",
+     "summary": "Protein shake bottle, 12 fl oz (label)",
+     "cal": 200,
+     "protein": 20,
+     "carbs": 14,
+     "fat": 9
     }
    ],
-   "burn_total": 847,
-   "burn_active": 136,
+   "burn_total": 950,
+   "burn_active": 166,
    "weight_lb": null
   }
  ],
@@ -165107,6 +165116,11 @@
     12,
     74,
     87
+   ],
+   [
+    13,
+    62,
+    93
    ]
   ]
  },
