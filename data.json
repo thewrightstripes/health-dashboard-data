@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T17:45:01.185597+00:00",
+ "generated_at": "2026-12-20T19:45:25.837109+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -4585,8 +4585,8 @@
      "fat": 32
     }
    ],
-   "burn_total": 2238,
-   "burn_active": 527,
+   "burn_total": 2231,
+   "burn_active": 524,
    "weight_lb": 155.6
   },
   {
@@ -4671,10 +4671,10 @@
    "date": "2026-12-20",
    "burn_complete": false,
    "intake": {
-    "cal": 230,
-    "protein": 41,
-    "carbs": 6,
-    "fat": 4
+    "cal": 490,
+    "protein": 45,
+    "carbs": 43,
+    "fat": 16
    },
    "meals": [
     {
@@ -4694,11 +4694,29 @@
      "protein": 40,
      "carbs": 6,
      "fat": 4
+    },
+    {
+     "time": "10:21",
+     "type": "breakfast",
+     "summary": "Snack photo estimate: green crinkle cookie with red candy heart",
+     "cal": 160,
+     "protein": 2,
+     "carbs": 24,
+     "fat": 7
+    },
+    {
+     "time": "10:22",
+     "type": "snack",
+     "summary": "Snack photo estimate: macaron",
+     "cal": 100,
+     "protein": 2,
+     "carbs": 13,
+     "fat": 5
     }
    ],
-   "burn_total": 700,
-   "burn_active": 45,
-   "weight_lb": null
+   "burn_total": 910,
+   "burn_active": 82,
+   "weight_lb": 157.6
   }
  ],
  "workouts": [
@@ -165143,13 +165161,13 @@
    ],
    [
     22,
-    60,
-    91
+    58,
+    81
    ],
    [
     23,
     56,
-    79
+    78
    ]
   ],
   "2026-12-19": [
@@ -165160,18 +165178,18 @@
    ],
    [
     1,
-    52,
-    74
+    50,
+    78
    ],
    [
     2,
-    51,
+    50,
     83
    ],
    [
     3,
     50,
-    77
+    80
    ],
    [
     4,
@@ -165180,68 +165198,68 @@
    ],
    [
     5,
-    50,
-    78
+    51,
+    88
    ],
    [
     6,
     50,
-    88
+    78
    ],
    [
-    7,
-    51,
-    64
+    12,
+    75,
+    87
    ],
    [
     13,
-    68,
+    66,
     118
    ],
    [
     14,
-    67,
-    93
-   ],
-   [
-    15,
-    69,
+    68,
     102
    ],
    [
-    16,
-    80,
-    100
+    15,
+    61,
+    87
    ],
    [
-    17,
-    64,
+    16,
+    75,
     118
    ],
    [
+    17,
+    67,
+    88
+   ],
+   [
     18,
-    72,
+    74,
     98
    ],
    [
     19,
-    68,
-    98
-   ],
-   [
-    20,
-    65,
+    64,
     100
    ],
    [
+    20,
+    61,
+    85
+   ],
+   [
     21,
-    59,
+    58,
     90
    ],
    [
     22,
     52,
-    83
+    77
    ],
    [
     23,
