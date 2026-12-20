@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T03:45:08.121500+00:00",
+ "generated_at": "2026-12-20T05:45:04.631657+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -4663,15 +4663,15 @@
      "fat": 8
     }
    ],
-   "burn_total": 1792,
-   "burn_active": 388,
+   "burn_total": 1999,
+   "burn_active": 440,
    "weight_lb": 156.4
   }
  ],
  "workouts": [
   {
    "id": "healthconnect_3f1988d7-715f-3704-9131-07f59b4d0a24",
-   "type": "other",
+   "type": "traditionalStrengthTraining",
    "date": "2026-12-17",
    "start": "17:00",
    "end": "18:00",
@@ -4682,7 +4682,7 @@
   },
   {
    "id": "healthconnect_a73e3e94-b661-3a32-9a71-c3721356e8fa",
-   "type": "other",
+   "type": "traditionalStrengthTraining",
    "date": "2026-12-16",
    "start": "20:33",
    "end": "20:34",
@@ -14380,7 +14380,7 @@
   },
   {
    "id": "healthconnect_d4422695-192b-3f88-bc9e-770aaabd37a1",
-   "type": "other",
+   "type": "stairClimbing",
    "date": "2026-12-14",
    "start": "20:27",
    "end": "20:37",
@@ -165192,8 +165192,18 @@
    ],
    [
     19,
-    75,
+    68,
     98
+   ],
+   [
+    20,
+    65,
+    100
+   ],
+   [
+    21,
+    61,
+    85
    ]
   ]
  },
