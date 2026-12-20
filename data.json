@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T01:45:00.090599+00:00",
+ "generated_at": "2026-12-20T03:45:08.121500+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -4593,10 +4593,10 @@
    "date": "2026-12-19",
    "burn_complete": false,
    "intake": {
-    "cal": 1790,
-    "protein": 92,
-    "carbs": 179,
-    "fat": 79
+    "cal": 2600,
+    "protein": 152,
+    "carbs": 251,
+    "fat": 109
    },
    "meals": [
     {
@@ -4643,10 +4643,28 @@
      "protein": 20,
      "carbs": 14,
      "fat": 9
+    },
+    {
+     "time": "18:32",
+     "type": "dinner",
+     "summary": "Dinner photo estimate: breaded flounder fillet with cherry tomatoes, orzo with spinach about 1 cup, Hiyo",
+     "cal": 630,
+     "protein": 38,
+     "carbs": 66,
+     "fat": 22
+    },
+    {
+     "time": "18:39",
+     "type": "dinner",
+     "summary": "Second serving photo estimate: smaller breaded flounder fillet with cherry tomatoes",
+     "cal": 180,
+     "protein": 22,
+     "carbs": 6,
+     "fat": 8
     }
    ],
-   "burn_total": 1504,
-   "burn_active": 261,
+   "burn_total": 1792,
+   "burn_active": 388,
    "weight_lb": 156.4
   }
  ],
@@ -165159,8 +165177,23 @@
    ],
    [
     16,
-    81,
+    80,
     100
+   ],
+   [
+    17,
+    64,
+    118
+   ],
+   [
+    18,
+    72,
+    98
+   ],
+   [
+    19,
+    75,
+    98
    ]
   ]
  },
