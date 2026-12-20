@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T19:45:25.837109+00:00",
+ "generated_at": "2026-12-20T21:45:00.136147+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -4671,10 +4671,10 @@
    "date": "2026-12-20",
    "burn_complete": false,
    "intake": {
-    "cal": 490,
-    "protein": 45,
-    "carbs": 43,
-    "fat": 16
+    "cal": 1520,
+    "protein": 89,
+    "carbs": 121,
+    "fat": 72
    },
    "meals": [
     {
@@ -4712,10 +4712,19 @@
      "protein": 2,
      "carbs": 13,
      "fat": 5
+    },
+    {
+     "time": "11:50",
+     "type": "lunch",
+     "summary": "Lunch photo estimate: Cheeky Cafe chicken and egg sandwich with bacon, about half the sweet potato fries (rest uneaten, after photo), black coffee",
+     "cal": 1030,
+     "protein": 44,
+     "carbs": 78,
+     "fat": 56
     }
    ],
-   "burn_total": 910,
-   "burn_active": 82,
+   "burn_total": 1098,
+   "burn_active": 154,
    "weight_lb": 157.6
   }
  ],
