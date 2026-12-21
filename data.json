@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T13:45:27.036254+00:00",
+ "generated_at": "2026-12-21T15:44:49.911477+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -4671,10 +4671,10 @@
    "date": "2026-12-20",
    "burn_complete": true,
    "intake": {
-    "cal": 1520,
-    "protein": 89,
-    "carbs": 121,
-    "fat": 72
+    "cal": 2255,
+    "protein": 120,
+    "carbs": 190,
+    "fat": 105
    },
    "meals": [
     {
@@ -4721,6 +4721,15 @@
      "protein": 44,
      "carbs": 78,
      "fat": 56
+    },
+    {
+     "time": "17:30",
+     "type": "dinner",
+     "summary": "Movie meal at Avengers: Doomsday (reported Dec 21): chicken tenders, half a small popcorn, 3 M&M pieces, half a root beer",
+     "cal": 735,
+     "protein": 31,
+     "carbs": 69,
+     "fat": 33
     }
    ],
    "burn_total": 2356,
@@ -4732,8 +4741,8 @@
    "burn_complete": false,
    "intake": null,
    "meals": [],
-   "burn_total": 339,
-   "burn_active": null,
+   "burn_total": 487,
+   "burn_active": 41,
    "weight_lb": null
   }
  ],
