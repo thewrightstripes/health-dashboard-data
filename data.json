@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T03:44:51.549793+00:00",
+ "generated_at": "2026-12-21T05:45:00.779072+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -4723,12 +4723,23 @@
      "fat": 56
     }
    ],
-   "burn_total": 1874,
-   "burn_active": 458,
+   "burn_total": 2196,
+   "burn_active": 601,
    "weight_lb": 157.6
   }
  ],
  "workouts": [
+  {
+   "id": "healthconnect_5f607194-c081-365d-82b4-74de0180018a",
+   "type": "walking",
+   "date": "2026-12-20",
+   "start": "19:36",
+   "end": "19:52",
+   "dur_min": 16,
+   "hr_avg": 91,
+   "hr_max": 116,
+   "distance_m": 685
+  },
   {
    "id": "healthconnect_3f1988d7-715f-3704-9131-07f59b4d0a24",
    "type": "traditionalStrengthTraining",
@@ -165329,8 +165340,18 @@
    ],
    [
     19,
-    70,
-    92
+    76,
+    116
+   ],
+   [
+    20,
+    78,
+    124
+   ],
+   [
+    21,
+    76,
+    102
    ]
   ]
  },
