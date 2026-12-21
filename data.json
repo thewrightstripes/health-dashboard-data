@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T19:44:54.266313+00:00",
+ "generated_at": "2026-12-21T21:45:06.501031+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -4740,10 +4740,10 @@
    "date": "2026-12-21",
    "burn_complete": false,
    "intake": {
-    "cal": 550,
-    "protein": 36,
-    "carbs": 79,
-    "fat": 12
+    "cal": 1100,
+    "protein": 66,
+    "carbs": 129,
+    "fat": 36
    },
    "meals": [
     {
@@ -4763,10 +4763,19 @@
      "protein": 30,
      "carbs": 66,
      "fat": 10
+    },
+    {
+     "time": "12:59",
+     "type": "lunch",
+     "summary": "Turkey sandwich on sourdough: 3 turkey slices, 1 slice medium cheddar, romaine lettuce, roma tomato, deli mustard, avocado oil mayonnaise; Topo Chico lime",
+     "cal": 550,
+     "protein": 30,
+     "carbs": 50,
+     "fat": 24
     }
    ],
-   "burn_total": 911,
-   "burn_active": 108,
+   "burn_total": 1226,
+   "burn_active": 276,
    "weight_lb": 157.0
   }
  ],
@@ -165404,8 +165413,23 @@
    ],
    [
     10,
-    68,
+    69,
     100
+   ],
+   [
+    11,
+    56,
+    113
+   ],
+   [
+    12,
+    78,
+    113
+   ],
+   [
+    13,
+    74,
+    112
    ]
   ]
  },
