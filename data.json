@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T21:45:06.501031+00:00",
+ "generated_at": "2026-12-21T23:44:51.079764+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -4732,18 +4732,18 @@
      "fat": 33
     }
    ],
-   "burn_total": 2322,
-   "burn_active": 602,
+   "burn_total": 2342,
+   "burn_active": 615,
    "weight_lb": 157.6
   },
   {
    "date": "2026-12-21",
    "burn_complete": false,
    "intake": {
-    "cal": 1100,
-    "protein": 66,
-    "carbs": 129,
-    "fat": 36
+    "cal": 1420,
+    "protein": 106,
+    "carbs": 152,
+    "fat": 44
    },
    "meals": [
     {
@@ -4772,14 +4772,43 @@
      "protein": 30,
      "carbs": 50,
      "fat": 24
+    },
+    {
+     "time": "14:19",
+     "type": "snack",
+     "summary": "Snack photo (label): nacho cheese protein chips, 1 serving (140 cal per label)",
+     "cal": 140,
+     "protein": 20,
+     "carbs": 5,
+     "fat": 4
+    },
+    {
+     "time": "15:20",
+     "type": "snack",
+     "summary": "Drink photo (label): protein drink, 12 fl oz bottle (20g protein, maca, ashwagandha)",
+     "cal": 180,
+     "protein": 20,
+     "carbs": 18,
+     "fat": 4
     }
    ],
-   "burn_total": 1226,
-   "burn_active": 276,
+   "burn_total": 1572,
+   "burn_active": 443,
    "weight_lb": 157.0
   }
  ],
  "workouts": [
+  {
+   "id": "healthconnect_97df400f-d293-33c2-aa48-63bd69da5b61",
+   "type": "walking",
+   "date": "2026-12-21",
+   "start": "14:35",
+   "end": "14:51",
+   "dur_min": 16,
+   "hr_avg": 86,
+   "hr_max": 127,
+   "distance_m": 742
+  },
   {
    "id": "healthconnect_5f607194-c081-365d-82b4-74de0180018a",
    "type": "walking",
@@ -165401,7 +165430,7 @@
    ],
    [
     21,
-    72,
+    69,
     102
    ]
   ],
@@ -165424,12 +165453,22 @@
    [
     12,
     78,
-    113
+    106
    ],
    [
     13,
+    70,
+    113
+   ],
+   [
+    14,
     74,
-    112
+    127
+   ],
+   [
+    15,
+    81,
+    111
    ]
   ]
  },
