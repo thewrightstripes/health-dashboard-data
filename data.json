@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T21:44:52.608983+00:00",
+ "generated_at": "2026-12-22T23:45:01.478911+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -4809,10 +4809,10 @@
    "date": "2026-12-22",
    "burn_complete": false,
    "intake": {
-    "cal": 1220,
-    "protein": 76,
-    "carbs": 134,
-    "fat": 43
+    "cal": 1490,
+    "protein": 82,
+    "carbs": 172,
+    "fat": 54
    },
    "meals": [
     {
@@ -4832,10 +4832,19 @@
      "protein": 44,
      "carbs": 46,
      "fat": 19
+    },
+    {
+     "time": "15:29",
+     "type": "snack",
+     "summary": "Snack photo: 2 dried mango slices, 3 seed clusters",
+     "cal": 270,
+     "protein": 6,
+     "carbs": 38,
+     "fat": 11
     }
    ],
-   "burn_total": 1422,
-   "burn_active": 479,
+   "burn_total": 1625,
+   "burn_active": 602,
    "weight_lb": null
   }
  ],
@@ -165608,43 +165617,48 @@
    ],
    [
     6,
-    51,
-    83
-   ],
-   [
-    7,
-    56,
+    54,
     94
    ],
    [
-    8,
+    7,
     54,
-    78
+    79
+   ],
+   [
+    8,
+    72,
+    90
    ],
    [
     9,
-    72,
-    95
+    82,
+    142
    ],
    [
     10,
-    102,
+    92,
     163
    ],
    [
     11,
-    66,
-    96
+    65,
+    90
    ],
    [
     12,
-    65,
+    62,
     101
    ],
    [
     13,
-    56,
-    75
+    54,
+    80
+   ],
+   [
+    14,
+    71,
+    114
    ]
   ]
  },
