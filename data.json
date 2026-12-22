@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T01:44:53.847183+00:00",
+ "generated_at": "2026-12-22T03:45:12.189407+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -4740,10 +4740,10 @@
    "date": "2026-12-21",
    "burn_complete": false,
    "intake": {
-    "cal": 1420,
-    "protein": 106,
-    "carbs": 152,
-    "fat": 44
+    "cal": 2270,
+    "protein": 166,
+    "carbs": 212,
+    "fat": 80
    },
    "meals": [
     {
@@ -4790,14 +4790,34 @@
      "protein": 20,
      "carbs": 18,
      "fat": 4
+    },
+    {
+     "time": "18:52",
+     "type": "dinner",
+     "summary": "Dinner at Charlotte (menu): half Spiced Carrot & Red Lentil Soup (split with Kera) + Grilled Elk Rack with sweet potato pav\u00e9, king trumpet mushroom, swiss chard",
+     "cal": 850,
+     "protein": 60,
+     "carbs": 60,
+     "fat": 36
     }
    ],
-   "burn_total": 1859,
-   "burn_active": 546,
+   "burn_total": 2357,
+   "burn_active": 688,
    "weight_lb": 157.0
   }
  ],
  "workouts": [
+  {
+   "id": "healthconnect_45a467c8-200b-3664-85f6-53e6f433ef4a",
+   "type": "traditionalStrengthTraining",
+   "date": "2026-12-21",
+   "start": "16:50",
+   "end": "18:00",
+   "dur_min": 70,
+   "hr_avg": 110,
+   "hr_max": 172,
+   "distance_m": 585
+  },
   {
    "id": "healthconnect_97df400f-d293-33c2-aa48-63bd69da5b61",
    "type": "walking",
@@ -165472,13 +165492,23 @@
    ],
    [
     16,
-    80,
+    77,
     142
    ],
    [
     17,
-    100,
-    139
+    113,
+    172
+   ],
+   [
+    18,
+    84,
+    128
+   ],
+   [
+    19,
+    69,
+    85
    ]
   ]
  },
