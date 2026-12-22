@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T19:45:05.743527+00:00",
+ "generated_at": "2026-12-22T21:44:52.608983+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -4808,24 +4808,48 @@
   {
    "date": "2026-12-22",
    "burn_complete": false,
-   "intake": null,
-   "meals": [],
-   "burn_total": 1226,
-   "burn_active": 360,
+   "intake": {
+    "cal": 1220,
+    "protein": 76,
+    "carbs": 134,
+    "fat": 43
+   },
+   "meals": [
+    {
+     "time": "07:00",
+     "type": "breakfast",
+     "summary": "Double cappuccino, 2% milk, half pump Torani syrup (standing coffee); Barebells protein bar + blueberry muffin (reported)",
+     "cal": 690,
+     "protein": 32,
+     "carbs": 88,
+     "fat": 24
+    },
+    {
+     "time": "11:33",
+     "type": "lunch",
+     "summary": "Lunch photo: grilled chicken teriyaki bowl, white rice, red cabbage, broccoli, cucumber, sesame, sauce on side (after photo: about half the rice and most of the sauce left)",
+     "cal": 530,
+     "protein": 44,
+     "carbs": 46,
+     "fat": 19
+    }
+   ],
+   "burn_total": 1422,
+   "burn_active": 479,
    "weight_lb": null
   }
  ],
  "workouts": [
   {
    "id": "healthconnect_7890bfce-910f-34e4-b102-210c64df1026",
-   "type": "cycling",
+   "type": "skatingSports",
    "date": "2026-12-22",
-   "start": "10:12",
-   "end": "10:34",
-   "dur_min": 22,
-   "hr_avg": 119,
+   "start": "10:00",
+   "end": "10:30",
+   "dur_min": 30,
+   "hr_avg": 112,
    "hr_max": 163,
-   "distance_m": 811
+   "distance_m": 421
   },
   {
    "id": "healthconnect_45a467c8-200b-3664-85f6-53e6f433ef4a",
@@ -165609,8 +165633,18 @@
    ],
    [
     11,
-    69,
+    66,
     96
+   ],
+   [
+    12,
+    65,
+    101
+   ],
+   [
+    13,
+    56,
+    75
    ]
   ]
  },
