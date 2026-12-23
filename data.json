@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T17:45:03.922005+00:00",
+ "generated_at": "2026-12-23T19:45:00.427843+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -4852,7 +4852,7 @@
      "fat": 38
     }
    ],
-   "burn_total": 2876,
+   "burn_total": 2910,
    "burn_active": 836,
    "weight_lb": null
   },
@@ -4860,10 +4860,10 @@
    "date": "2026-12-23",
    "burn_complete": false,
    "intake": {
-    "cal": 490,
-    "protein": 27,
-    "carbs": 54,
-    "fat": 17
+    "cal": 630,
+    "protein": 55,
+    "carbs": 57,
+    "fat": 18
    },
    "meals": [
     {
@@ -4883,10 +4883,19 @@
      "protein": 21,
      "carbs": 41,
      "fat": 15
+    },
+    {
+     "time": "10:46",
+     "type": "snack",
+     "summary": "Protein shake: Transparent Labs Grass-Fed Whey Protein Isolate, S'Mores, 1 scoop",
+     "cal": 140,
+     "protein": 28,
+     "carbs": 3,
+     "fat": 1
     }
    ],
-   "burn_total": 712,
-   "burn_active": 67,
+   "burn_total": 920,
+   "burn_active": 130,
    "weight_lb": null
   }
  ],
@@ -165750,8 +165759,8 @@
    ],
    [
     23,
-    53,
-    70
+    52,
+    74
    ]
   ],
   "2026-12-23": [
@@ -165777,8 +165786,8 @@
    ],
    [
     4,
-    49,
-    74
+    48,
+    70
    ],
    [
     5,
@@ -165787,13 +165796,28 @@
    ],
    [
     6,
-    49,
+    48,
     78
    ],
    [
     7,
     52,
     75
+   ],
+   [
+    9,
+    64,
+    95
+   ],
+   [
+    10,
+    61,
+    103
+   ],
+   [
+    11,
+    52,
+    63
    ]
   ]
  },
