@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T19:45:00.427843+00:00",
+ "generated_at": "2026-12-23T21:44:48.307848+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -4852,7 +4852,7 @@
      "fat": 38
     }
    ],
-   "burn_total": 2910,
+   "burn_total": 2876,
    "burn_active": 836,
    "weight_lb": null
   },
@@ -4860,10 +4860,10 @@
    "date": "2026-12-23",
    "burn_complete": false,
    "intake": {
-    "cal": 630,
-    "protein": 55,
-    "carbs": 57,
-    "fat": 18
+    "cal": 1325,
+    "protein": 95,
+    "carbs": 127,
+    "fat": 45
    },
    "meals": [
     {
@@ -4892,10 +4892,28 @@
      "protein": 28,
      "carbs": 3,
      "fat": 1
+    },
+    {
+     "time": "11:54",
+     "type": "lunch",
+     "summary": "Lunch photo: broccolini and romaine salad with half a roma tomato, white onion, half a serving of Newman's Own dressing, and two tuna packets (80 cal, 16g protein each)",
+     "cal": 315,
+     "protein": 36,
+     "carbs": 18,
+     "fat": 10
+    },
+    {
+     "time": "12:39",
+     "type": "lunch",
+     "summary": "Snack photo: chocolate cupcake with white frosting",
+     "cal": 380,
+     "protein": 4,
+     "carbs": 52,
+     "fat": 17
     }
    ],
-   "burn_total": 920,
-   "burn_active": 130,
+   "burn_total": 1113,
+   "burn_active": 171,
    "weight_lb": null
   }
  ],
@@ -165759,8 +165777,8 @@
    ],
    [
     23,
-    52,
-    74
+    53,
+    70
    ]
   ],
   "2026-12-23": [
@@ -165786,8 +165804,8 @@
    ],
    [
     4,
-    48,
-    70
+    49,
+    74
    ],
    [
     5,
@@ -165796,7 +165814,7 @@
    ],
    [
     6,
-    48,
+    49,
     78
    ],
    [
@@ -165806,18 +165824,28 @@
    ],
    [
     9,
-    64,
+    65,
     95
    ],
    [
     10,
-    61,
+    62,
     103
    ],
    [
     11,
-    52,
-    63
+    59,
+    97
+   ],
+   [
+    12,
+    60,
+    84
+   ],
+   [
+    13,
+    57,
+    85
    ]
   ]
  },
