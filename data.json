@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T01:44:51.257232+00:00",
+ "generated_at": "2026-12-23T03:44:54.309246+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -4809,10 +4809,10 @@
    "date": "2026-12-22",
    "burn_complete": false,
    "intake": {
-    "cal": 1490,
-    "protein": 82,
-    "carbs": 172,
-    "fat": 54
+    "cal": 2340,
+    "protein": 137,
+    "carbs": 242,
+    "fat": 92
    },
    "meals": [
     {
@@ -4841,10 +4841,19 @@
      "protein": 6,
      "carbs": 38,
      "fat": 11
+    },
+    {
+     "time": "18:28",
+     "type": "dinner",
+     "summary": "Dinner: West African cassava leaf stew with pork and shrimp, foufou (pounded yam)",
+     "cal": 850,
+     "protein": 55,
+     "carbs": 70,
+     "fat": 38
     }
    ],
-   "burn_total": 2017,
-   "burn_active": 725,
+   "burn_total": 2504,
+   "burn_active": 809,
    "weight_lb": null
   }
  ],
@@ -165667,13 +165676,18 @@
    ],
    [
     16,
-    86,
-    141
+    76,
+    114
    ],
    [
     17,
-    118,
-    147
+    119,
+    167
+   ],
+   [
+    18,
+    109,
+    123
    ]
   ]
  },
