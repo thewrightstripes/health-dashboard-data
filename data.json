@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T01:44:51.004964+00:00",
+ "generated_at": "2026-12-24T03:45:03.266439+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -4860,10 +4860,10 @@
    "date": "2026-12-23",
    "burn_complete": false,
    "intake": {
-    "cal": 1325,
-    "protein": 95,
-    "carbs": 127,
-    "fat": 45
+    "cal": 2190,
+    "protein": 143,
+    "carbs": 210,
+    "fat": 82
    },
    "meals": [
     {
@@ -4910,10 +4910,46 @@
      "protein": 4,
      "carbs": 52,
      "fat": 17
+    },
+    {
+     "time": "18:39",
+     "type": "dinner",
+     "summary": "Dinner at sushi restaurant: 2 pieces octopus nigiri, 2 pieces scallop nigiri, 5 pieces rainbow roll, quarter cup edamame in shells",
+     "cal": 435,
+     "protein": 22,
+     "carbs": 55,
+     "fat": 13
+    },
+    {
+     "time": "18:54",
+     "type": "snack",
+     "summary": "1 piece crab tempura nigiri",
+     "cal": 70,
+     "protein": 3,
+     "carbs": 9,
+     "fat": 3
+    },
+    {
+     "time": "18:56",
+     "type": "snack",
+     "summary": "Photo: 3 pieces hamachi sashimi",
+     "cal": 120,
+     "protein": 14,
+     "carbs": 0,
+     "fat": 6
+    },
+    {
+     "time": "19:11",
+     "type": "dinner",
+     "summary": "Wonderful Honey Roasted pistachios, 0.75 oz pack (label); 2 pieces Philadelphia roll",
+     "cal": 240,
+     "protein": 9,
+     "carbs": 19,
+     "fat": 15
     }
    ],
-   "burn_total": 1700,
-   "burn_active": 510,
+   "burn_total": 1857,
+   "burn_active": 585,
    "weight_lb": null
   }
  ],
@@ -165864,8 +165900,13 @@
    ],
    [
     17,
-    74,
-    90
+    69,
+    108
+   ],
+   [
+    18,
+    76,
+    93
    ]
   ]
  },
