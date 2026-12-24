@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T15:45:00.531164+00:00",
+ "generated_at": "2026-12-24T17:44:58.758952+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -4955,10 +4955,34 @@
   {
    "date": "2026-12-24",
    "burn_complete": false,
-   "intake": null,
-   "meals": [],
-   "burn_total": 541,
-   "burn_active": 49,
+   "intake": {
+    "cal": 700,
+    "protein": 45,
+    "carbs": 54,
+    "fat": 32
+   },
+   "meals": [
+    {
+     "time": "07:00",
+     "type": "snack",
+     "summary": "Standing coffee: double cappuccino, 2% milk, half pump Torani syrup (auto-logged)",
+     "cal": 110,
+     "protein": 6,
+     "carbs": 13,
+     "fat": 2
+    },
+    {
+     "time": "09:21",
+     "type": "breakfast",
+     "summary": "Photo breakfast: scrambled eggs (about 3), Greek yogurt with sliced strawberries and seed granola",
+     "cal": 590,
+     "protein": 39,
+     "carbs": 41,
+     "fat": 30
+    }
+   ],
+   "burn_total": 716,
+   "burn_active": 115,
    "weight_lb": null
   }
  ],
@@ -165976,8 +166000,18 @@
    ],
    [
     7,
-    65,
+    60,
     92
+   ],
+   [
+    8,
+    52,
+    67
+   ],
+   [
+    9,
+    62,
+    87
    ]
   ]
  },
