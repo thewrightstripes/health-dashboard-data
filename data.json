@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T21:44:49.824376+00:00",
+ "generated_at": "2026-12-24T23:44:51.939274+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -4956,10 +4956,10 @@
    "date": "2026-12-24",
    "burn_complete": false,
    "intake": {
-    "cal": 720,
-    "protein": 45,
-    "carbs": 59,
-    "fat": 32
+    "cal": 1860,
+    "protein": 133,
+    "carbs": 115,
+    "fat": 89
    },
    "meals": [
     {
@@ -4988,10 +4988,37 @@
      "protein": 0,
      "carbs": 5,
      "fat": 0
+    },
+    {
+     "time": "14:46",
+     "type": "snack",
+     "summary": "Olli salami snack pack (label: 210 cal per serving)",
+     "cal": 210,
+     "protein": 10,
+     "carbs": 1,
+     "fat": 17
+    },
+    {
+     "time": "15:04",
+     "type": "snack",
+     "summary": "Air fryer teriyaki chicken with broccoli and red pepper (no rice, generous plate)",
+     "cal": 700,
+     "protein": 75,
+     "carbs": 35,
+     "fat": 25
+    },
+    {
+     "time": "15:06",
+     "type": "snack",
+     "summary": "Guacamole (about 1/4 cup) with corn chips",
+     "cal": 230,
+     "protein": 3,
+     "carbs": 20,
+     "fat": 15
     }
    ],
-   "burn_total": 1307,
-   "burn_active": 407,
+   "burn_total": 1563,
+   "burn_active": 510,
    "weight_lb": null
   }
  ],
@@ -166009,43 +166036,53 @@
    ],
    [
     6,
-    50,
-    74
+    58,
+    89
    ],
    [
     7,
-    60,
+    54,
     92
    ],
    [
     8,
-    52,
-    67
+    58,
+    87
    ],
    [
     9,
-    68,
-    98
+    72,
+    100
    ],
    [
     10,
-    79,
+    76,
     103
    ],
    [
     11,
-    66,
-    93
+    70,
+    134
    ],
    [
     12,
-    88,
+    84,
     153
    ],
    [
     13,
     68,
-    77
+    117
+   ],
+   [
+    14,
+    79,
+    126
+   ],
+   [
+    15,
+    80,
+    89
    ]
   ]
  },
