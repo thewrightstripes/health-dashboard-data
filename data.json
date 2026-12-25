@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T01:44:53.696986+00:00",
+ "generated_at": "2026-12-25T03:44:54.522289+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -4954,12 +4954,12 @@
   },
   {
    "date": "2026-12-24",
-   "burn_complete": false,
+   "burn_complete": true,
    "intake": {
-    "cal": 2140,
-    "protein": 138,
-    "carbs": 160,
-    "fat": 98
+    "cal": 2590,
+    "protein": 163,
+    "carbs": 190,
+    "fat": 123
    },
    "meals": [
     {
@@ -5024,10 +5024,19 @@
      "protein": 5,
      "carbs": 45,
      "fat": 9
+    },
+    {
+     "time": "17:38",
+     "type": "dinner",
+     "summary": "Chili with guacamole, sour cream, shredded cheese, cilantro (small serving)",
+     "cal": 450,
+     "protein": 25,
+     "carbs": 30,
+     "fat": 25
     }
    ],
-   "burn_total": 1791,
-   "burn_active": 548,
+   "burn_total": 2063,
+   "burn_active": 604,
    "weight_lb": null
   }
  ],
@@ -166100,8 +166109,18 @@
    ],
    [
     17,
-    74,
-    86
+    78,
+    111
+   ],
+   [
+    18,
+    76,
+    112
+   ],
+   [
+    19,
+    64,
+    90
    ]
   ]
  },
