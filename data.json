@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T21:44:52.484835+00:00",
+ "generated_at": "2026-12-25T23:44:51.622333+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -5043,10 +5043,10 @@
    "date": "2026-12-25",
    "burn_complete": false,
    "intake": {
-    "cal": 330,
-    "protein": 46,
-    "carbs": 19,
-    "fat": 6
+    "cal": 1780,
+    "protein": 116,
+    "carbs": 74,
+    "fat": 101
    },
    "meals": [
     {
@@ -5066,10 +5066,19 @@
      "protein": 40,
      "carbs": 6,
      "fat": 4
+    },
+    {
+     "time": "13:56",
+     "type": "lunch",
+     "summary": "Christmas dinner: prime rib (2 slices, about 8 oz) with horseradish cream, stuffing, bread, green beans, brussels sprouts",
+     "cal": 1450,
+     "protein": 70,
+     "carbs": 55,
+     "fat": 95
     }
    ],
-   "burn_total": 1258,
-   "burn_active": 294,
+   "burn_total": 1549,
+   "burn_active": 466,
    "weight_lb": null
   }
  ],
@@ -166199,8 +166208,18 @@
    ],
    [
     13,
-    64,
-    80
+    69,
+    100
+   ],
+   [
+    14,
+    77,
+    109
+   ],
+   [
+    15,
+    80,
+    98
    ]
   ]
  },
