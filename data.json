@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T17:45:05.170541+00:00",
+ "generated_at": "2026-12-25T19:44:56.461719+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -5042,10 +5042,34 @@
   {
    "date": "2026-12-25",
    "burn_complete": false,
-   "intake": null,
-   "meals": [],
-   "burn_total": 650,
-   "burn_active": 64,
+   "intake": {
+    "cal": 330,
+    "protein": 46,
+    "carbs": 19,
+    "fat": 6
+   },
+   "meals": [
+    {
+     "time": "07:00",
+     "type": "snack",
+     "summary": "Standing coffee: double cappuccino, 2% milk, half pump Torani syrup (auto-logged)",
+     "cal": 110,
+     "protein": 6,
+     "carbs": 13,
+     "fat": 2
+    },
+    {
+     "time": "11:26",
+     "type": "lunch",
+     "summary": "Garden of Life Raw Organic Protein & Greens, 2 servings (label: 110/20/3/2 per serving)",
+     "cal": 220,
+     "protein": 40,
+     "carbs": 6,
+     "fat": 4
+    }
+   ],
+   "burn_total": 969,
+   "burn_active": 154,
    "weight_lb": null
   }
  ],
@@ -166150,8 +166174,23 @@
    ],
    [
     8,
-    64,
+    67,
     103
+   ],
+   [
+    9,
+    58,
+    95
+   ],
+   [
+    10,
+    68,
+    99
+   ],
+   [
+    11,
+    83,
+    115
    ]
   ]
  },
