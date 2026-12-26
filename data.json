@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T01:45:07.644797+00:00",
+ "generated_at": "2026-12-26T03:44:51.788725+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -5043,10 +5043,10 @@
    "date": "2026-12-25",
    "burn_complete": false,
    "intake": {
-    "cal": 1780,
-    "protein": 116,
-    "carbs": 74,
-    "fat": 101
+    "cal": 2510,
+    "protein": 162,
+    "carbs": 98,
+    "fat": 150
    },
    "meals": [
     {
@@ -5075,10 +5075,19 @@
      "protein": 70,
      "carbs": 55,
      "fat": 95
+    },
+    {
+     "time": "17:45",
+     "type": "dinner",
+     "summary": "Open-face prime rib sandwich (about 6 oz prime rib on bread, horseradish cream, pickle spear)",
+     "cal": 730,
+     "protein": 46,
+     "carbs": 24,
+     "fat": 49
     }
    ],
-   "burn_total": 1805,
-   "burn_active": 569,
+   "burn_total": 2060,
+   "burn_active": 602,
    "weight_lb": null
   }
  ],
@@ -166230,6 +166239,16 @@
     17,
     77,
     101
+   ],
+   [
+    18,
+    76,
+    118
+   ],
+   [
+    19,
+    62,
+    89
    ]
   ]
  },
