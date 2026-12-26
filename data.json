@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T19:44:58.564379+00:00",
+ "generated_at": "2026-12-26T21:44:54.184194+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -5086,8 +5086,8 @@
      "fat": 49
     }
    ],
-   "burn_total": 2342,
-   "burn_active": 632,
+   "burn_total": 2417,
+   "burn_active": 656,
    "weight_lb": null
   },
   {
@@ -5137,12 +5137,34 @@
      "fat": 29
     }
    ],
-   "burn_total": 991,
-   "burn_active": 221,
+   "burn_total": 1593,
+   "burn_active": 336,
    "weight_lb": null
   }
  ],
  "workouts": [
+  {
+   "id": "healthconnect_80578156-f757-3e4c-93ae-0e137d716a08",
+   "type": "cycling",
+   "date": "2026-12-26",
+   "start": "12:53",
+   "end": "13:10",
+   "dur_min": 17,
+   "hr_avg": null,
+   "hr_max": null,
+   "distance_m": null
+  },
+  {
+   "id": "healthconnect_2e7db0fb-07a6-360b-8dea-2278af1e1ac7",
+   "type": "traditionalStrengthTraining",
+   "date": "2026-12-26",
+   "start": "12:04",
+   "end": "12:48",
+   "dur_min": 44,
+   "hr_avg": null,
+   "hr_max": null,
+   "distance_m": 290
+  },
   {
    "id": "healthconnect_ba457104-f787-339a-b286-fcb870dd5a39",
    "type": "traditionalStrengthTraining",
@@ -166308,8 +166330,8 @@
    ],
    [
     21,
-    71,
-    96
+    74,
+    103
    ],
    [
     22,
@@ -166340,8 +166362,13 @@
    ],
    [
     10,
-    56,
-    65
+    55,
+    68
+   ],
+   [
+    11,
+    61,
+    108
    ]
   ]
  },
