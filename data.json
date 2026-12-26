@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T17:45:00.948037+00:00",
+ "generated_at": "2026-12-26T19:44:58.564379+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -5093,10 +5093,52 @@
   {
    "date": "2026-12-26",
    "burn_complete": false,
-   "intake": null,
-   "meals": [],
-   "burn_total": 750,
-   "burn_active": 155,
+   "intake": {
+    "cal": 1080,
+    "protein": 39,
+    "carbs": 149,
+    "fat": 32
+   },
+   "meals": [
+    {
+     "time": "07:00",
+     "type": "snack",
+     "summary": "Standing coffee: double cappuccino, 2% milk, half pump Torani syrup (auto-logged)",
+     "cal": 110,
+     "protein": 6,
+     "carbs": 13,
+     "fat": 2
+    },
+    {
+     "time": "09:39",
+     "type": "breakfast",
+     "summary": "Yuzu salmon rice ball (onigiri, 110g; label: 210 cal, 50g carbs, 1g fat, protein 3g per Paul)",
+     "cal": 210,
+     "protein": 3,
+     "carbs": 50,
+     "fat": 1
+    },
+    {
+     "time": "09:45",
+     "type": "breakfast",
+     "summary": "Pickled plum rice ball (onigiri; label: 150 cal, 4g protein, 32g carbs, 0g fat)",
+     "cal": 150,
+     "protein": 4,
+     "carbs": 32,
+     "fat": 0
+    },
+    {
+     "time": "11:23",
+     "type": "lunch",
+     "summary": "PCC chorizo and egg breakfast burrito (egg, red potatoes, cheddar, chorizo, sour cream; no nutrition panel, est.)",
+     "cal": 610,
+     "protein": 26,
+     "carbs": 54,
+     "fat": 29
+    }
+   ],
+   "burn_total": 991,
+   "burn_active": 221,
    "weight_lb": null
   }
  ],
@@ -166290,6 +166332,16 @@
     8,
     73,
     97
+   ],
+   [
+    9,
+    72,
+    107
+   ],
+   [
+    10,
+    56,
+    65
    ]
   ]
  },
