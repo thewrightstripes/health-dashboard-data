@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T01:44:52.818590+00:00",
+ "generated_at": "2026-12-27T03:44:50.971310+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -5094,10 +5094,10 @@
    "date": "2026-12-26",
    "burn_complete": false,
    "intake": {
-    "cal": 1220,
-    "protein": 67,
-    "carbs": 152,
-    "fat": 33
+    "cal": 2220,
+    "protein": 141,
+    "carbs": 260,
+    "fat": 59
    },
    "meals": [
     {
@@ -5144,10 +5144,28 @@
      "protein": 28,
      "carbs": 3,
      "fat": 1
+    },
+    {
+     "time": "18:18",
+     "type": "dinner",
+     "summary": "Crawlspace Gastropub KBBQ chicken bowl (generous marinated chicken, about 1.5 cups white rice, spinach, bean sprouts, kimchi; no mac salad visible; est. from photo)",
+     "cal": 930,
+     "protein": 74,
+     "carbs": 92,
+     "fat": 26
+    },
+    {
+     "time": "18:20",
+     "type": "snack",
+     "summary": "Asahi Super Dry 0.0 (330ml bottle, NA beer; est.)",
+     "cal": 70,
+     "protein": 0,
+     "carbs": 16,
+     "fat": 0
     }
    ],
-   "burn_total": 2085,
-   "burn_active": 542,
+   "burn_total": 2316,
+   "burn_active": 610,
    "weight_lb": null
   }
  ],
@@ -166398,6 +166416,16 @@
     16,
     73,
     110
+   ],
+   [
+    17,
+    64,
+    92
+   ],
+   [
+    18,
+    67,
+    102
    ]
   ]
  },
