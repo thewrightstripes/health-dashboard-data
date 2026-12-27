@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T19:45:09.946752+00:00",
+ "generated_at": "2026-12-27T21:45:00.437012+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -5164,17 +5164,50 @@
      "fat": 0
     }
    ],
-   "burn_total": 2738,
+   "burn_total": 2739,
    "burn_active": 677,
    "weight_lb": null
   },
   {
    "date": "2026-12-27",
    "burn_complete": false,
-   "intake": null,
-   "meals": [],
-   "burn_total": 897,
-   "burn_active": 153,
+   "intake": {
+    "cal": 985,
+    "protein": 42,
+    "carbs": 91,
+    "fat": 49
+   },
+   "meals": [
+    {
+     "time": "07:00",
+     "type": "snack",
+     "summary": "Standing coffee: double cappuccino, 2% milk, half pump Torani syrup (auto-logged)",
+     "cal": 110,
+     "protein": 6,
+     "carbs": 13,
+     "fat": 2
+    },
+    {
+     "time": "10:00",
+     "type": "breakfast",
+     "summary": "Banana (medium; est.); Apple pie, 1 slice (est.)",
+     "cal": 405,
+     "protein": 4,
+     "carbs": 72,
+     "fat": 14
+    },
+    {
+     "time": "13:02",
+     "type": "lunch",
+     "summary": "Omelette with herbs and smoked salmon, herbed cream sauce, mixed green salad (est. from photo)",
+     "cal": 470,
+     "protein": 32,
+     "carbs": 6,
+     "fat": 33
+    }
+   ],
+   "burn_total": 1221,
+   "burn_active": 367,
    "weight_lb": 157.4
   }
  ],
@@ -166450,6 +166483,11 @@
     21,
     75,
     111
+   ],
+   [
+    22,
+    87,
+    94
    ]
   ],
   "2026-12-27": [
@@ -166462,6 +166500,21 @@
     10,
     70,
     94
+   ],
+   [
+    11,
+    80,
+    101
+   ],
+   [
+    12,
+    76,
+    113
+   ],
+   [
+    13,
+    67,
+    85
    ]
   ]
  },
