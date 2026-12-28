@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T03:45:08.058349+00:00",
+ "generated_at": "2026-12-28T05:44:57.262856+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -5172,10 +5172,10 @@
    "date": "2026-12-27",
    "burn_complete": false,
    "intake": {
-    "cal": 1595,
-    "protein": 80,
-    "carbs": 141,
-    "fat": 77
+    "cal": 1665,
+    "protein": 82,
+    "carbs": 151,
+    "fat": 79
    },
    "meals": [
     {
@@ -5213,10 +5213,19 @@
      "protein": 38,
      "carbs": 50,
      "fat": 28
+    },
+    {
+     "time": "19:41",
+     "type": "snack",
+     "summary": "Cheesy focaccia, two bites (est.)",
+     "cal": 70,
+     "protein": 2,
+     "carbs": 10,
+     "fat": 2
     }
    ],
-   "burn_total": 1992,
-   "burn_active": 767,
+   "burn_total": 2270,
+   "burn_active": 880,
    "weight_lb": 157.4
   }
  ],
@@ -166552,8 +166561,18 @@
    ],
    [
     19,
-    58,
-    71
+    64,
+    95
+   ],
+   [
+    20,
+    67,
+    117
+   ],
+   [
+    21,
+    80,
+    117
    ]
   ]
  },
