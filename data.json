@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T15:45:03.840675+00:00",
+ "generated_at": "2026-12-28T17:45:09.747745+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -5231,10 +5231,34 @@
   {
    "date": "2026-12-28",
    "burn_complete": false,
-   "intake": null,
-   "meals": [],
-   "burn_total": 621,
-   "burn_active": 118,
+   "intake": {
+    "cal": 435,
+    "protein": 42,
+    "carbs": 47,
+    "fat": 8
+   },
+   "meals": [
+    {
+     "time": "08:39",
+     "type": "breakfast",
+     "summary": "Pineapple ginger shot (est.; standing coffee skipped); Nitro cold brew, unsweetened (est.)",
+     "cal": 55,
+     "protein": 0,
+     "carbs": 12,
+     "fat": 0
+    },
+    {
+     "time": "09:03",
+     "type": "breakfast",
+     "summary": "Oikos Pro yogurt, 2 containers (label: 90 cal, 15g protein, 6g carbs, 0g fat each); RXBAR, 1 bar (label: 200 cal, 12g protein, 23g carbs, 8g fat)",
+     "cal": 380,
+     "protein": 42,
+     "carbs": 35,
+     "fat": 8
+    }
+   ],
+   "burn_total": 893,
+   "burn_active": 255,
    "weight_lb": null
   }
  ],
@@ -166632,7 +166656,17 @@
    ],
    [
     7,
+    78,
+    106
+   ],
+   [
+    8,
     62,
+    89
+   ],
+   [
+    9,
+    57,
     71
    ]
   ]
