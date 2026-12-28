@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T17:45:09.747745+00:00",
+ "generated_at": "2026-12-28T19:44:52.426320+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -5224,18 +5224,18 @@
      "fat": 2
     }
    ],
-   "burn_total": 2400,
-   "burn_active": 882,
+   "burn_total": 2390,
+   "burn_active": 880,
    "weight_lb": 157.4
   },
   {
    "date": "2026-12-28",
    "burn_complete": false,
    "intake": {
-    "cal": 435,
-    "protein": 42,
-    "carbs": 47,
-    "fat": 8
+    "cal": 605,
+    "protein": 61,
+    "carbs": 61,
+    "fat": 12
    },
    "meals": [
     {
@@ -5255,10 +5255,28 @@
      "protein": 42,
      "carbs": 35,
      "fat": 8
+    },
+    {
+     "time": "10:23",
+     "type": "snack",
+     "summary": "Ham, 2 slices (est. from photo; oatmeal bake not eaten)",
+     "cal": 120,
+     "protein": 18,
+     "carbs": 2,
+     "fat": 4
+    },
+    {
+     "time": "10:29",
+     "type": "snack",
+     "summary": "Melon cup, cantaloupe and honeydew (est. from photo)",
+     "cal": 50,
+     "protein": 1,
+     "carbs": 12,
+     "fat": 0
     }
    ],
-   "burn_total": 893,
-   "burn_active": 255,
+   "burn_total": 1003,
+   "burn_active": 272,
    "weight_lb": null
   }
  ],
@@ -166604,18 +166622,18 @@
    ],
    [
     21,
-    72,
+    69,
     117
    ],
    [
     22,
-    58,
+    57,
     93
    ],
    [
     23,
-    55,
-    67
+    51,
+    75
    ]
   ],
   "2026-12-28": [
@@ -166646,7 +166664,7 @@
    ],
    [
     5,
-    48,
+    50,
     74
    ],
    [
@@ -166666,8 +166684,18 @@
    ],
    [
     9,
-    57,
-    71
+    58,
+    84
+   ],
+   [
+    10,
+    61,
+    80
+   ],
+   [
+    11,
+    64,
+    92
    ]
   ]
  },
