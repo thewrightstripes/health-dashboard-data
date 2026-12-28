@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T01:44:58.850712+00:00",
+ "generated_at": "2026-12-28T03:45:08.058349+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -5172,10 +5172,10 @@
    "date": "2026-12-27",
    "burn_complete": false,
    "intake": {
-    "cal": 985,
-    "protein": 42,
-    "carbs": 91,
-    "fat": 49
+    "cal": 1595,
+    "protein": 80,
+    "carbs": 141,
+    "fat": 77
    },
    "meals": [
     {
@@ -5204,10 +5204,19 @@
      "protein": 32,
      "carbs": 6,
      "fat": 33
+    },
+    {
+     "time": "19:19",
+     "type": "dinner",
+     "summary": "Seared scallops (4) with cauliflower pur\u00e9e, romanesco, potatoes, zucchini, herb oil (est. from photo); NA cocktail: Pathfinder and pineapple juice (est.)",
+     "cal": 610,
+     "protein": 38,
+     "carbs": 50,
+     "fat": 28
     }
    ],
-   "burn_total": 1680,
-   "burn_active": 628,
+   "burn_total": 1992,
+   "burn_active": 767,
    "weight_lb": 157.4
   }
  ],
@@ -166530,6 +166539,21 @@
     16,
     74,
     121
+   ],
+   [
+    17,
+    76,
+    103
+   ],
+   [
+    18,
+    71,
+    102
+   ],
+   [
+    19,
+    58,
+    71
    ]
   ]
  },
