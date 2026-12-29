@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T23:44:56.010969+00:00",
+ "generated_at": "2026-12-29T01:45:07.557369+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -5230,12 +5230,12 @@
   },
   {
    "date": "2026-12-28",
-   "burn_complete": false,
+   "burn_complete": true,
    "intake": {
-    "cal": 1985,
-    "protein": 115,
-    "carbs": 182,
-    "fat": 82
+    "cal": 2985,
+    "protein": 190,
+    "carbs": 212,
+    "fat": 147
    },
    "meals": [
     {
@@ -5282,10 +5282,19 @@
      "protein": 54,
      "carbs": 121,
      "fat": 70
+    },
+    {
+     "time": "18:56",
+     "type": "dinner",
+     "summary": "Salmon, about 5 oz (est. from photo); BBQ pork ribs, about 3\u20134 ribs (est. from photo); Corn on the cob, about half a cob (est. from photo); Broccolini, 2 stalks (est. from photo); Stuffed mushroom with cheese and spinach, 1 (est. from photo)",
+     "cal": 1000,
+     "protein": 75,
+     "carbs": 30,
+     "fat": 65
     }
    ],
-   "burn_total": 1533,
-   "burn_active": 379,
+   "burn_total": 1789,
+   "burn_active": 538,
    "weight_lb": null
   }
  ],
@@ -166718,8 +166727,23 @@
    ],
    [
     16,
-    68,
+    66,
     96
+   ],
+   [
+    17,
+    70,
+    108
+   ],
+   [
+    18,
+    69,
+    108
+   ],
+   [
+    19,
+    70,
+    83
    ]
   ]
  },
