@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T17:44:59.686053+00:00",
+ "generated_at": "2026-12-30T19:45:04.456788+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -5379,10 +5379,10 @@
    "date": "2026-12-30",
    "burn_complete": false,
    "intake": {
-    "cal": 285,
-    "protein": 22,
-    "carbs": 32,
-    "fat": 9
+    "cal": 785,
+    "protein": 94,
+    "carbs": 46,
+    "fat": 26
    },
    "meals": [
     {
@@ -5411,10 +5411,28 @@
      "protein": 7,
      "carbs": 2,
      "fat": 5
+    },
+    {
+     "time": "11:40",
+     "type": "snack",
+     "summary": "Quest protein chips, 1 bag (Dec 29 label: 140 cal, 20g protein, 4g carbs, 4.5g fat)",
+     "cal": 140,
+     "protein": 20,
+     "carbs": 4,
+     "fat": 5
+    },
+    {
+     "time": "12:37",
+     "type": "lunch",
+     "summary": "Grilled chicken salad, balsamic dressing on side amount TBD (photo estimate without dressing: about 6 oz grilled chicken, lettuce, tomato, olives, feta); Unsweet iced tea",
+     "cal": 360,
+     "protein": 52,
+     "carbs": 10,
+     "fat": 12
     }
    ],
-   "burn_total": 830,
-   "burn_active": 163,
+   "burn_total": 1056,
+   "burn_active": 333,
    "weight_lb": null
   }
  ],
@@ -167043,8 +167061,18 @@
    ],
    [
     10,
-    62,
+    64,
     90
+   ],
+   [
+    11,
+    64,
+    96
+   ],
+   [
+    12,
+    58,
+    83
    ]
   ]
  },
