@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T19:45:04.456788+00:00",
+ "generated_at": "2026-12-30T21:45:00.629622+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -5379,10 +5379,10 @@
    "date": "2026-12-30",
    "burn_complete": false,
    "intake": {
-    "cal": 785,
+    "cal": 1125,
     "protein": 94,
-    "carbs": 46,
-    "fat": 26
+    "carbs": 104,
+    "fat": 40
    },
    "meals": [
     {
@@ -5424,15 +5424,24 @@
     {
      "time": "12:37",
      "type": "lunch",
-     "summary": "Grilled chicken salad, balsamic dressing on side amount TBD (photo estimate without dressing: about 6 oz grilled chicken, lettuce, tomato, olives, feta); Unsweet iced tea",
-     "cal": 360,
+     "summary": "Grilled chicken salad, balsamic dressing on side amount TBD (photo estimate without dressing: about 6 oz grilled chicken, lettuce, tomato, olives, feta); Unsweet iced tea; Balsamic dressing, half the ramekin (estimate: about 1.5 oz)",
+     "cal": 480,
      "protein": 52,
-     "carbs": 10,
-     "fat": 12
+     "carbs": 16,
+     "fat": 24
+    },
+    {
+     "time": "14:14",
+     "type": "lunch",
+     "summary": "Candy, 1 serving 6 pieces 26.5g (label: 110 cal, 0g protein, 23g carbs, 1.5g fat); Red Bull, 1 can 8.4 oz (label: 110 cal, 0g protein, 29g carbs, 0g fat)",
+     "cal": 220,
+     "protein": 0,
+     "carbs": 52,
+     "fat": 2
     }
    ],
-   "burn_total": 1056,
-   "burn_active": 333,
+   "burn_total": 1312,
+   "burn_active": 580,
    "weight_lb": null
   }
  ],
@@ -167066,13 +167075,23 @@
    ],
    [
     11,
-    64,
+    62,
     96
    ],
    [
     12,
-    58,
-    83
+    60,
+    108
+   ],
+   [
+    13,
+    66,
+    92
+   ],
+   [
+    14,
+    78,
+    114
    ]
   ]
  },
