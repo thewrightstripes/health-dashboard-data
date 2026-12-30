@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T03:45:00.344048+00:00",
+ "generated_at": "2026-12-30T05:44:51.628763+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -5301,10 +5301,10 @@
    "date": "2026-12-29",
    "burn_complete": true,
    "intake": {
-    "cal": 1505,
-    "protein": 109,
-    "carbs": 125,
-    "fat": 63
+    "cal": 1794,
+    "protein": 136,
+    "carbs": 147,
+    "fat": 73
    },
    "meals": [
     {
@@ -5360,10 +5360,19 @@
      "protein": 19,
      "carbs": 5,
      "fat": 4
+    },
+    {
+     "time": "23:08",
+     "type": "snack",
+     "summary": "Old Wisconsin turkey sticks, 2 sticks (label: 80 cal, 7g protein, 2g carbs, 5g fat); Quest protein chips, 1 bag (label: 140 cal, 20g protein, 4g carbs, 4.5g fat); Heineken 0.0, 1 can 11.2 oz (label: 69 cal, 0g protein, 16g carbs, 0g fat)",
+     "cal": 289,
+     "protein": 27,
+     "carbs": 22,
+     "fat": 10
     }
    ],
-   "burn_total": 2290,
-   "burn_active": 1005,
+   "burn_total": 2495,
+   "burn_active": 1143,
    "weight_lb": null
   }
  ],
@@ -166966,7 +166975,17 @@
    [
     21,
     67,
-    81
+    111
+   ],
+   [
+    22,
+    58,
+    90
+   ],
+   [
+    23,
+    64,
+    82
    ]
   ]
  },
