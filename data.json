@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T15:44:53.581428+00:00",
+ "generated_at": "2026-12-30T17:44:59.686053+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -5378,10 +5378,43 @@
   {
    "date": "2026-12-30",
    "burn_complete": false,
-   "intake": null,
-   "meals": [],
-   "burn_total": 650,
-   "burn_active": 40,
+   "intake": {
+    "cal": 285,
+    "protein": 22,
+    "carbs": 32,
+    "fat": 9
+   },
+   "meals": [
+    {
+     "time": "09:37",
+     "type": "breakfast",
+     "summary": "Greek yogurt with blueberries and strawberry, mug (photo estimate, side view confirms shallow mug: about 170g yogurt plus about 14 blueberries and 1 large strawberry)",
+     "cal": 170,
+     "protein": 15,
+     "carbs": 25,
+     "fat": 2
+    },
+    {
+     "time": "09:39",
+     "type": "snack",
+     "summary": "Keurig coffee with a splash of sweet cream (estimate: about 1 Tbsp sweet cream creamer)",
+     "cal": 35,
+     "protein": 0,
+     "carbs": 5,
+     "fat": 2
+    },
+    {
+     "time": "10:27",
+     "type": "snack",
+     "summary": "Old Wisconsin turkey sticks, 1 serving 2 sticks (same as Dec 29 label: 80 cal, 7g protein, 2g carbs, 5g fat)",
+     "cal": 80,
+     "protein": 7,
+     "carbs": 2,
+     "fat": 5
+    }
+   ],
+   "burn_total": 830,
+   "burn_active": 163,
    "weight_lb": null
   }
  ],
@@ -167002,6 +167035,16 @@
     8,
     58,
     104
+   ],
+   [
+    9,
+    55,
+    86
+   ],
+   [
+    10,
+    62,
+    90
    ]
   ]
  },
