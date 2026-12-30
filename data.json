@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T01:44:58.222458+00:00",
+ "generated_at": "2026-12-30T03:45:00.344048+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -5301,10 +5301,10 @@
    "date": "2026-12-29",
    "burn_complete": true,
    "intake": {
-    "cal": 609,
-    "protein": 50,
-    "carbs": 60,
-    "fat": 19
+    "cal": 1505,
+    "protein": 109,
+    "carbs": 125,
+    "fat": 63
    },
    "meals": [
     {
@@ -5342,14 +5342,43 @@
      "protein": 2,
      "carbs": 45,
      "fat": 0
+    },
+    {
+     "time": "20:29",
+     "type": "dinner",
+     "summary": "Torchy's Tacos Crossroads taco, 1 taco (official nutrition: 346 cal, 20g protein, 18g carbs, 22g fat); Torchy's Tacos Brushfire taco, 1 taco (official nutrition: 300 cal, 18g protein, 25g carbs, 14g fat); Dippin' Dots, 1/2 cup (estimate: 110 cal, 2g protein, 17g carbs, 4g fat)",
+     "cal": 756,
+     "protein": 40,
+     "carbs": 60,
+     "fat": 40
+    },
+    {
+     "time": "20:30",
+     "type": "snack",
+     "summary": "Quest protein chips, 1 bag (standard bag estimate: 140 cal, 19g protein, 5g carbs, 4g fat)",
+     "cal": 140,
+     "protein": 19,
+     "carbs": 5,
+     "fat": 4
     }
    ],
-   "burn_total": 2015,
-   "burn_active": 875,
+   "burn_total": 2290,
+   "burn_active": 1005,
    "weight_lb": null
   }
  ],
  "workouts": [
+  {
+   "id": "healthconnect_fecd7223-78db-360a-b4fc-daeac5404fc7",
+   "type": "walking",
+   "date": "2026-12-29",
+   "start": "19:15",
+   "end": "19:34",
+   "dur_min": 19,
+   "hr_avg": 83,
+   "hr_max": 100,
+   "distance_m": 561
+  },
   {
    "id": "healthconnect_d9847df5-6c2d-3d4b-a399-4a944f24c11a",
    "type": "walking",
@@ -166926,8 +166955,18 @@
    ],
    [
     19,
-    81,
+    76,
     123
+   ],
+   [
+    20,
+    66,
+    106
+   ],
+   [
+    21,
+    67,
+    81
    ]
   ]
  },
