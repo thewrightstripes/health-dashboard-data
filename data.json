@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T23:44:49.368771+00:00",
+ "generated_at": "2026-12-30T01:44:58.222458+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -5299,7 +5299,7 @@
   },
   {
    "date": "2026-12-29",
-   "burn_complete": false,
+   "burn_complete": true,
    "intake": {
     "cal": 609,
     "protein": 50,
@@ -5344,12 +5344,23 @@
      "fat": 0
     }
    ],
-   "burn_total": 1633,
-   "burn_active": 625,
+   "burn_total": 2015,
+   "burn_active": 875,
    "weight_lb": null
   }
  ],
  "workouts": [
+  {
+   "id": "healthconnect_d9847df5-6c2d-3d4b-a399-4a944f24c11a",
+   "type": "walking",
+   "date": "2026-12-29",
+   "start": "18:23",
+   "end": "18:41",
+   "dur_min": 18,
+   "hr_avg": 79,
+   "hr_max": 92,
+   "distance_m": 372
+  },
   {
    "id": "healthconnect_80578156-f757-3e4c-93ae-0e137d716a08",
    "type": "cycling",
@@ -166900,8 +166911,23 @@
    ],
    [
     16,
-    64,
-    82
+    67,
+    87
+   ],
+   [
+    17,
+    68,
+    108
+   ],
+   [
+    18,
+    78,
+    106
+   ],
+   [
+    19,
+    81,
+    123
    ]
   ]
  },
