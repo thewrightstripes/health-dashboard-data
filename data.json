@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T17:44:49.670813+00:00",
+ "generated_at": "2026-12-31T19:45:00.106507+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -5456,10 +5456,43 @@
   {
    "date": "2026-12-31",
    "burn_complete": false,
-   "intake": null,
-   "meals": [],
-   "burn_total": 966,
-   "burn_active": 182,
+   "intake": {
+    "cal": 1195,
+    "protein": 82,
+    "carbs": 93,
+    "fat": 50
+   },
+   "meals": [
+    {
+     "time": "08:00",
+     "type": "breakfast",
+     "summary": "Muscle Milk Pro, vanilla, 1 bottle 14 oz (label: 210 cal, 40g protein, 10g carbs, 2.5g fat); Black coffee",
+     "cal": 210,
+     "protein": 40,
+     "carbs": 10,
+     "fat": 3
+    },
+    {
+     "time": "11:57",
+     "type": "snack",
+     "summary": "Clif bar, half bar (label for 1 bar: 250 cal, 10g protein, 43g carbs, 6g fat)",
+     "cal": 125,
+     "protein": 5,
+     "carbs": 22,
+     "fat": 3
+    },
+    {
+     "time": "12:26",
+     "type": "lunch",
+     "summary": "Lunch: restaurant burger with bun and cheese, lettuce and onion left on plate (photo estimate, after photo); Ridged potato chips, ate about half the serving, rest left (photo estimate, after photo); Unsweet iced tea",
+     "cal": 860,
+     "protein": 37,
+     "carbs": 61,
+     "fat": 44
+    }
+   ],
+   "burn_total": 1123,
+   "burn_active": 266,
    "weight_lb": null
   }
  ],
@@ -167216,8 +167249,18 @@
    ],
    [
     10,
-    67,
+    66,
     93
+   ],
+   [
+    11,
+    69,
+    95
+   ],
+   [
+    12,
+    71,
+    100
    ]
   ]
  },
