@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T01:45:05.282485+00:00",
+ "generated_at": "2026-12-31T03:44:51.994118+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -5379,10 +5379,10 @@
    "date": "2026-12-30",
    "burn_complete": false,
    "intake": {
-    "cal": 1125,
-    "protein": 94,
-    "carbs": 104,
-    "fat": 40
+    "cal": 2105,
+    "protein": 179,
+    "carbs": 159,
+    "fat": 79
    },
    "meals": [
     {
@@ -5438,10 +5438,19 @@
      "protein": 0,
      "carbs": 52,
      "fat": 2
+    },
+    {
+     "time": "18:23",
+     "type": "dinner",
+     "summary": "Dinner: chicken and shrimp plate with avocado/tomato salad, ate everything except half the Mexican rice (photo estimate, provisional main plate 765 cal minus half rice 105 cal); Chips and queso (photo estimate); Unsweet iced tea",
+     "cal": 980,
+     "protein": 85,
+     "carbs": 55,
+     "fat": 39
     }
    ],
-   "burn_total": 1863,
-   "burn_active": 777,
+   "burn_total": 2043,
+   "burn_active": 788,
    "weight_lb": null
   }
  ],
@@ -167126,8 +167135,18 @@
    ],
    [
     19,
-    63,
-    72
+    65,
+    98
+   ],
+   [
+    20,
+    74,
+    93
+   ],
+   [
+    21,
+    73,
+    93
    ]
   ]
  },
