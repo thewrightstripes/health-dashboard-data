@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T09:44:50.730642+00:00",
+ "generated_at": "2027-01-01T11:44:59.068466+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -5035,8 +5035,8 @@
      "fat": 25
     }
    ],
-   "burn_total": 2471,
-   "burn_active": 649,
+   "burn_total": 2420,
+   "burn_active": 641,
    "weight_lb": null
   },
   {
@@ -5449,7 +5449,7 @@
      "fat": 39
     }
    ],
-   "burn_total": 2161,
+   "burn_total": 2203,
    "burn_active": 788,
    "weight_lb": null
   },
@@ -5500,7 +5500,7 @@
      "fat": 64
     }
    ],
-   "burn_total": 2548,
+   "burn_total": 2585,
    "burn_active": 938,
    "weight_lb": null
   },
@@ -5509,7 +5509,7 @@
    "burn_complete": false,
    "intake": null,
    "meals": [],
-   "burn_total": 219,
+   "burn_total": 351,
    "burn_active": null,
    "weight_lb": null
   }
@@ -166664,7 +166664,7 @@
    ],
    [
     23,
-    70,
+    68,
     112
    ]
   ],
@@ -167211,18 +167211,18 @@
    ],
    [
     21,
-    56,
-    73
+    60,
+    93
    ],
    [
     22,
-    56,
+    57,
     77
    ],
    [
     23,
     52,
-    73
+    75
    ]
   ],
   "2026-12-31": [
@@ -167338,7 +167338,7 @@
    ],
    [
     22,
-    70,
+    68,
     91
    ]
   ]
