@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T17:44:54.898385+00:00",
+ "generated_at": "2027-01-01T19:45:00.469131+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -5509,12 +5509,34 @@
    "burn_complete": false,
    "intake": null,
    "meals": [],
-   "burn_total": 939,
-   "burn_active": 188,
+   "burn_total": 1418,
+   "burn_active": 498,
    "weight_lb": null
   }
  ],
  "workouts": [
+  {
+   "id": "healthconnect_88f7687c-a229-3846-85fe-5547d7197a14",
+   "type": "walking",
+   "date": "2027-01-01",
+   "start": "12:28",
+   "end": "12:43",
+   "dur_min": 15,
+   "hr_avg": 96,
+   "hr_max": 119,
+   "distance_m": 310
+  },
+  {
+   "id": "healthconnect_fc66241d-25f1-3c6a-9316-5d59b7cde3c6",
+   "type": "walking",
+   "date": "2027-01-01",
+   "start": "11:06",
+   "end": "12:17",
+   "dur_min": 71,
+   "hr_avg": 80,
+   "hr_max": 123,
+   "distance_m": 2170
+  },
   {
    "id": "healthconnect_f72fff62-9a11-3432-95a5-9037b0916835",
    "type": "traditionalStrengthTraining",
@@ -167355,8 +167377,23 @@
    ],
    [
     10,
-    72,
+    68,
+    100
+   ],
+   [
+    11,
+    80,
+    123
+   ],
+   [
+    12,
+    80,
     119
+   ],
+   [
+    13,
+    66,
+    76
    ]
   ]
  },
