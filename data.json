@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T21:44:58.025138+00:00",
+ "generated_at": "2027-01-01T23:44:47.839910+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -5507,14 +5507,62 @@
   {
    "date": "2027-01-01",
    "burn_complete": false,
-   "intake": null,
-   "meals": [],
-   "burn_total": 1599,
-   "burn_active": 619,
+   "intake": {
+    "cal": 1045,
+    "protein": 52,
+    "carbs": 76,
+    "fat": 54
+   },
+   "meals": [
+    {
+     "time": "17:21",
+     "type": "dinner",
+     "summary": "Pearl River sandwich, all eaten: Cajun seasoned chicken breast, Swiss cheese, smoked sausage, boudin, mud bug sauce on brioche bun (menu description, photo estimate); French fries, ate about one third of a large serving, rest left (photo estimate, after photo); Ketchup, part of a small cup; Unsweet iced tea",
+     "cal": 1045,
+     "protein": 52,
+     "carbs": 76,
+     "fat": 54
+    }
+   ],
+   "burn_total": 2155,
+   "burn_active": 845,
    "weight_lb": null
   }
  ],
  "workouts": [
+  {
+   "id": "healthconnect_60b42526-2cb9-352d-92ab-c5acaccd1adb",
+   "type": "walking",
+   "date": "2027-01-01",
+   "start": "15:38",
+   "end": "15:54",
+   "dur_min": 17,
+   "hr_avg": 89,
+   "hr_max": 111,
+   "distance_m": 416
+  },
+  {
+   "id": "healthconnect_f987815d-3ced-32b0-ad67-fa606d5f26a2",
+   "type": "other",
+   "date": "2027-01-01",
+   "start": "14:29",
+   "end": "14:47",
+   "dur_min": 18,
+   "hr_avg": 97,
+   "hr_max": 122,
+   "distance_m": 66
+  },
+  {
+   "id": "healthconnect_88f7687c-a229-3846-85fe-5547d7197a14",
+   "type": "walking",
+   "date": "2027-01-01",
+   "start": "12:28",
+   "end": "12:43",
+   "dur_min": 15,
+   "hr_avg": 96,
+   "hr_max": 119,
+   "distance_m": 310
+  },
   {
    "id": "healthconnect_fc66241d-25f1-3c6a-9316-5d59b7cde3c6",
    "type": "walking",
@@ -167376,18 +167424,33 @@
    ],
    [
     12,
-    78,
+    83,
     123
    ],
    [
     13,
-    67,
+    64,
     100
    ],
    [
     14,
-    98,
+    85,
     122
+   ],
+   [
+    15,
+    86,
+    111
+   ],
+   [
+    16,
+    72,
+    108
+   ],
+   [
+    17,
+    89,
+    108
    ]
   ]
  },
