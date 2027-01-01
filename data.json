@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T23:44:51.575237+00:00",
+ "generated_at": "2027-01-01T01:45:10.023013+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -5455,12 +5455,12 @@
   },
   {
    "date": "2026-12-31",
-   "burn_complete": false,
+   "burn_complete": true,
    "intake": {
-    "cal": 1195,
-    "protein": 82,
-    "carbs": 93,
-    "fat": 50
+    "cal": 2145,
+    "protein": 144,
+    "carbs": 121,
+    "fat": 114
    },
    "meals": [
     {
@@ -5489,14 +5489,34 @@
      "protein": 37,
      "carbs": 61,
      "fat": 44
+    },
+    {
+     "time": "18:47",
+     "type": "dinner",
+     "summary": "Dinner plate, all eaten: stuffed pork slice, pork and steak pieces, deviled egg half, cheese, bok choy, guacamole with 2 tortilla chips, cracker (photo estimate)",
+     "cal": 950,
+     "protein": 62,
+     "carbs": 28,
+     "fat": 64
     }
    ],
-   "burn_total": 1688,
-   "burn_active": 560,
+   "burn_total": 2016,
+   "burn_active": 744,
    "weight_lb": null
   }
  ],
  "workouts": [
+  {
+   "id": "healthconnect_f72fff62-9a11-3432-95a5-9037b0916835",
+   "type": "traditionalStrengthTraining",
+   "date": "2026-12-31",
+   "start": "15:51",
+   "end": "16:48",
+   "dur_min": 57,
+   "hr_avg": 87,
+   "hr_max": 118,
+   "distance_m": 1071
+  },
   {
    "id": "healthconnect_eb695b4f-d768-3c60-97a1-472e0a150967",
    "type": "swimming",
@@ -167280,7 +167300,22 @@
    [
     16,
     86,
-    107
+    118
+   ],
+   [
+    17,
+    75,
+    106
+   ],
+   [
+    18,
+    72,
+    100
+   ],
+   [
+    19,
+    68,
+    102
    ]
   ]
  },
