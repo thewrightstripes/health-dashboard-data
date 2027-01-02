@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T15:45:09.204508+00:00",
+ "generated_at": "2027-01-02T17:45:05.042262+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -5549,10 +5549,34 @@
   {
    "date": "2027-01-02",
    "burn_complete": false,
-   "intake": null,
-   "meals": [],
-   "burn_total": 772,
-   "burn_active": 194,
+   "intake": {
+    "cal": 430,
+    "protein": 7,
+    "carbs": 59,
+    "fat": 20
+   },
+   "meals": [
+    {
+     "time": "10:18",
+     "type": "breakfast",
+     "summary": "Bacon, 1 piece; Banana, 1; Hash brown sticks, 4 small (photo estimate)",
+     "cal": 430,
+     "protein": 7,
+     "carbs": 59,
+     "fat": 20
+    },
+    {
+     "time": "10:20",
+     "type": "snack",
+     "summary": "Black coffee, no sweetener or milk",
+     "cal": 0,
+     "protein": 0,
+     "carbs": 0,
+     "fat": 0
+    }
+   ],
+   "burn_total": 1137,
+   "burn_active": 443,
    "weight_lb": null
   }
  ],
@@ -167530,8 +167554,23 @@
   "2027-01-02": [
    [
     8,
-    78,
+    77,
+    96
+   ],
+   [
+    9,
+    76,
     110
+   ],
+   [
+    10,
+    72,
+    117
+   ],
+   [
+    11,
+    76,
+    95
    ]
   ]
  },
