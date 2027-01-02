@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T23:44:47.839910+00:00",
+ "generated_at": "2027-01-02T01:44:53.944817+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -5508,12 +5508,21 @@
    "date": "2027-01-01",
    "burn_complete": false,
    "intake": {
-    "cal": 1045,
-    "protein": 52,
-    "carbs": 76,
-    "fat": 54
+    "cal": 2365,
+    "protein": 145,
+    "carbs": 171,
+    "fat": 115
    },
    "meals": [
+    {
+     "time": "09:00",
+     "type": "snack",
+     "summary": "Oikos zero sugar Greek yogurt, 1 container (same as Dec 28: 90 cal, 15g protein, 6g carbs, 0g fat)",
+     "cal": 90,
+     "protein": 15,
+     "carbs": 6,
+     "fat": 0
+    },
     {
      "time": "17:21",
      "type": "dinner",
@@ -5522,14 +5531,34 @@
      "protein": 52,
      "carbs": 76,
      "fat": 54
+    },
+    {
+     "time": "18:57",
+     "type": "dinner",
+     "summary": "Dinner plate, all finished: pork slices, collard greens, black-eyed peas, cornbread, baked stuffed mushroom (photo estimate)",
+     "cal": 1230,
+     "protein": 78,
+     "carbs": 89,
+     "fat": 61
     }
    ],
-   "burn_total": 2155,
-   "burn_active": 845,
+   "burn_total": 2457,
+   "burn_active": 970,
    "weight_lb": null
   }
  ],
  "workouts": [
+  {
+   "id": "healthconnect_0e1e7761-d507-3300-8c2a-07aa487cae44",
+   "type": "other",
+   "date": "2027-01-01",
+   "start": "17:31",
+   "end": "17:45",
+   "dur_min": 14,
+   "hr_avg": 81,
+   "hr_max": 105,
+   "distance_m": 229
+  },
   {
    "id": "healthconnect_60b42526-2cb9-352d-92ab-c5acaccd1adb",
    "type": "walking",
@@ -5540,6 +5569,17 @@
    "hr_avg": 89,
    "hr_max": 111,
    "distance_m": 416
+  },
+  {
+   "id": "healthconnect_8b30ac2b-1fc5-3eb7-acb2-861a62647bdb",
+   "type": "other",
+   "date": "2027-01-01",
+   "start": "15:19",
+   "end": "15:38",
+   "dur_min": 19,
+   "hr_avg": 87,
+   "hr_max": 111,
+   "distance_m": 441
   },
   {
    "id": "healthconnect_f987815d-3ced-32b0-ad67-fa606d5f26a2",
@@ -167449,8 +167489,18 @@
    ],
    [
     17,
-    89,
+    82,
     108
+   ],
+   [
+    18,
+    72,
+    109
+   ],
+   [
+    19,
+    70,
+    82
    ]
   ]
  },
