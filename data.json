@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T11:44:55.730156+00:00",
+ "generated_at": "2027-01-02T13:45:11.429331+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -5542,8 +5542,8 @@
      "fat": 61
     }
    ],
-   "burn_total": 2805,
-   "burn_active": 1042,
+   "burn_total": 2827,
+   "burn_active": 1064,
    "weight_lb": null
   },
   {
@@ -5551,8 +5551,8 @@
    "burn_complete": false,
    "intake": null,
    "meals": [],
-   "burn_total": 357,
-   "burn_active": null,
+   "burn_total": 515,
+   "burn_active": 1,
    "weight_lb": null
   }
  ],
@@ -5578,6 +5578,17 @@
    "hr_avg": 89,
    "hr_max": 111,
    "distance_m": 416
+  },
+  {
+   "id": "healthconnect_8b30ac2b-1fc5-3eb7-acb2-861a62647bdb",
+   "type": "other",
+   "date": "2027-01-01",
+   "start": "15:19",
+   "end": "15:38",
+   "dur_min": 19,
+   "hr_avg": 87,
+   "hr_max": 111,
+   "distance_m": 441
   },
   {
    "id": "healthconnect_f987815d-3ced-32b0-ad67-fa606d5f26a2",
@@ -167492,7 +167503,7 @@
    ],
    [
     18,
-    71,
+    72,
     109
    ],
    [
@@ -167507,8 +167518,13 @@
    ],
    [
     21,
-    68,
+    69,
     104
+   ],
+   [
+    22,
+    69,
+    100
    ]
   ]
  },
