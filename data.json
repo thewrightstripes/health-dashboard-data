@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T17:45:05.042262+00:00",
+ "generated_at": "2027-01-02T19:45:05.092030+00:00",
  "timezone": "America/Los_Angeles",
  "targets": {
   "cal": 2400,
@@ -5550,10 +5550,10 @@
    "date": "2027-01-02",
    "burn_complete": false,
    "intake": {
-    "cal": 430,
-    "protein": 7,
-    "carbs": 59,
-    "fat": 20
+    "cal": 1360,
+    "protein": 57,
+    "carbs": 151,
+    "fat": 61
    },
    "meals": [
     {
@@ -5573,14 +5573,43 @@
      "protein": 0,
      "carbs": 0,
      "fat": 0
+    },
+    {
+     "time": "12:30",
+     "type": "snack",
+     "summary": "Quest protein chips, 1 bag",
+     "cal": 140,
+     "protein": 20,
+     "carbs": 4,
+     "fat": 5
+    },
+    {
+     "time": "12:59",
+     "type": "lunch",
+     "summary": "Pork tamales, 2 large with sauce (photo estimate)",
+     "cal": 790,
+     "protein": 30,
+     "carbs": 88,
+     "fat": 36
     }
    ],
-   "burn_total": 1137,
-   "burn_active": 443,
+   "burn_total": 1349,
+   "burn_active": 518,
    "weight_lb": null
   }
  ],
  "workouts": [
+  {
+   "id": "healthconnect_45f58581-16b7-3e15-9941-a4aaa22cdf03",
+   "type": "walking",
+   "date": "2027-01-02",
+   "start": "11:20",
+   "end": "11:50",
+   "dur_min": 31,
+   "hr_avg": 80,
+   "hr_max": 101,
+   "distance_m": 701
+  },
   {
    "id": "healthconnect_0e1e7761-d507-3300-8c2a-07aa487cae44",
    "type": "other",
@@ -167569,8 +167598,18 @@
    ],
    [
     11,
-    76,
-    95
+    77,
+    101
+   ],
+   [
+    12,
+    59,
+    68
+   ],
+   [
+    13,
+    62,
+    88
    ]
   ]
  },
